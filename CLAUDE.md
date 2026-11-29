@@ -8,6 +8,7 @@
 - Mettre à jour `public/sitemap.xml` quand une page est ajoutée ou retirée.
 - Prévisualisation : `php -S localhost:8000 -t public` (ou configuration « site » de `.claude/launch.json`, serveur Python sans PHP).
 - Refonte v2 : direction B « Cockpit » retenue (maquette `design/maquettes-v2/v2-B-cockpit.html`), déclinée sur la branche `v2`. Ne pas réutiliser les chiffres inventés de la maquette (missions actives, taille du vivier) : s'en tenir aux chiffres déjà publiés.
+- Menu : la rubrique en cours est marquée par `aria-current` ("page" sur les pages, "location" sur l'accueil selon la section visible, géré dans `site.js`).
 - Cache : le `.htaccess` garde CSS et JS 7 jours. À chaque modification de `site.css` ou `site.js`, incrémenter le paramètre `?v=` dans toutes les pages.
 - Articles (`public/insights/<slug>.html`) : repris des posts LinkedIn de Lumax Consulting. Garder le texte du post, n'ajouter que titre, chapô, intertitres et encadré « L'essentiel » fidèles au post. Pour un nouvel article : copier un article existant, mettre à jour ses données structurées (Article + fil d'Ariane), puis ajouter la carte dans `insights/index.html`, la section Insights de l'accueil, `sitemap.xml` et `llms.txt`.
 - SEO/GEO : chaque page porte un bloc JSON-LD `@graph` (organisation, Benoit Maillard, site, plus le type propre à la page) et l'image de partage `/assets/img/og-lumax.png`.
