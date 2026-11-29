@@ -1,0 +1,39 @@
+# Lumax Consulting
+
+> Cabinet de conseil indépendant basé à Fontenay-sous-Bois (Île-de-France), fondé par Benoit Maillard. Lumax Consulting accompagne les directions générales et les DSI sur leurs infrastructures IT critiques : conseil en infrastructures et cloud, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance. Interventions en France et en Europe.
+
+Lumax Consulting (EURL, SIREN 930 883 657, RCS Créteil) intervient auprès de grands comptes et d'ETI des secteurs banque et finance, assurance, industrie, énergie, télécoms, santé, distribution et secteur public. Le cabinet édite aussi deux logiciels nés de ses missions : FinOps Cockpit et Vivier.
+
+## Expertises
+
+- [Conseil en infrastructures IT](https://lumax-consulting.fr/#services) : audit et schéma directeur, architecture cloud hybride et on-premise, résilience et plan de continuité, optimisation FinOps.
+- [Management de transition IT](https://lumax-consulting.fr/#services) : direction de programme de transformation, intérim de DSI, pilotage d'équipes infrastructure et production, gestion de crise.
+- [Formation des dirigeants à l'IA](https://lumax-consulting.fr/#services) : acculturation IA de COMEX et CODIR, masterclass, cadrage de feuille de route IA.
+- [Sourcing d'experts freelance IT](https://lumax-consulting.fr/freelances.html) : architectes cloud, chefs de projet, DevOps/SRE, cybersécurité, data et IA.
+
+## Réalisations
+
+- [FinOps Cockpit](https://lumax-consulting.fr/realisations.html#finops-cockpit) : pilotage des coûts Azure application par application (showback, hausses et baisses, économies chiffrées, synthèse direction PowerPoint). Hébergé en France chez OVHcloud ou installé chez le client, sans accès au tenant Azure. Tarif sur demande, essai de 30 jours.
+- [Vivier](https://lumax-consulting.fr/realisations.html#vivier) : CVthèque des cabinets de staffing IT (lecture des CV par IA, recherche par compétences, matching justifié avec les besoins clients, pipeline partagé, RGPD intégré).
+
+## Références
+
+- [Cas clients](https://lumax-consulting.fr/references.html) : dix missions anonymisées avec contexte, actions et résultats chiffrés.
+
+## Analyses
+
+- [Europe-Inde : la nouvelle géographie des données passe par Marseille](https://lumax-consulting.fr/insights/europe-inde-geographie-des-donnees.html) (3 février 2026)
+- [Souveraineté numérique : on ne pilote pas ce qu'on ne mesure pas](https://lumax-consulting.fr/insights/souverainete-numerique-mesurer-le-risque.html) (30 janvier 2026)
+- [Le plan allemand pour la souveraineté numérique, un signal pour l'Europe](https://lumax-consulting.fr/insights/allemagne-plan-souverainete-numerique.html) (28 janvier 2026)
+- [IA : comment Google a repris la main grâce à l'intégration verticale](https://lumax-consulting.fr/insights/google-gemini-integration-verticale-ia.html) (16 janvier 2026)
+
+## Contact
+
+- E-mail : contact@lumax-consulting.fr
+- Téléphone : +33 6 64 74 40 59
+- LinkedIn : https://www.linkedin.com/company/lumax-consulting/
+
+## Optional
+
+- [Mentions légales](https://lumax-consulting.fr/mentions-legales.html)
+- [Politique de confidentialité](https://lumax-consulting.fr/confidentialite.html)
