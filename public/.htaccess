@@ -3,6 +3,7 @@
 
 Options -Indexes
 ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
 
 # ─── HTTPS et domaine canonique (sans www) ───
 # SERVER_PORT plutôt que %{HTTPS}, méthode recommandée chez OVH.
