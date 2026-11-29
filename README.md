@@ -48,7 +48,7 @@ Sans PHP, `python3 -m http.server 8000 --directory public` suffit pour l'afficha
 
 ## Déploiement
 
-Le workflow [deploy.yml](.github/workflows/deploy.yml) synchronise `public/` vers `/www/` en FTPS. Il attend trois secrets dans *Settings → Secrets and variables → Actions* : `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`. Sans eux, il s'arrête sans rien envoyer. La procédure complète est dans [docs/GUIDE-GITHUB-ACTIONS-OVH.md](docs/GUIDE-GITHUB-ACTIONS-OVH.md).
+Le workflow [deploy.yml](.github/workflows/deploy.yml) synchronise `public/` vers `/www/` en FTP simple (le serveur OVH refuse FTPS ; utiliser un compte FTP dédié, limité à `/www/`). Il attend trois secrets dans *Settings → Secrets and variables → Actions* : `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`. Sans eux, il s'arrête sans rien envoyer. La procédure complète est dans [docs/GUIDE-GITHUB-ACTIONS-OVH.md](docs/GUIDE-GITHUB-ACTIONS-OVH.md).
 
 Avant une mise en ligne, vérifier dans `send.php` et `candidature.php` les variables `$destinataire`, `$expediteur` et `$domaines_autorises`.
 

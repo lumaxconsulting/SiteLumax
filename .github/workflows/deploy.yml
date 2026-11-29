@@ -1,6 +1,6 @@
 # Déploiement automatique vers l'hébergement OVH mutualisé
 #
-# À chaque push sur main, le contenu de public/ est synchronisé en FTPS
+# À chaque push sur main, le contenu de public/ est synchronisé en FTP
 # vers /www/ chez OVH. Lancement manuel possible depuis l'onglet Actions.
 #
 # Secrets à créer dans Settings → Secrets and variables → Actions :
@@ -24,7 +24,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Synchronisation FTPS vers OVH
+    name: Synchronisation FTP vers OVH
     runs-on: ubuntu-latest
 
     steps:
@@ -44,14 +44,16 @@ jobs:
         if: steps.check.outputs.ready == 'true'
         uses: actions/checkout@v4
 
-      - name: Déploiement FTPS vers OVH
+      - name: Déploiement FTP vers OVH
         if: steps.check.outputs.ready == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
+          # OVH cluster129 refuse FTPS (« 500 This security scheme is not implemented »).
+          # FTP simple : identifiants en clair, utiliser un compte FTP dédié limité à /www/.
+          protocol: ftp
           port: 21
           local-dir: ./public/
           server-dir: /www/
