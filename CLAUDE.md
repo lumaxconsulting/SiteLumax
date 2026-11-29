@@ -11,3 +11,4 @@
 - Cache : le `.htaccess` garde CSS et JS 7 jours. À chaque modification de `site.css` ou `site.js`, incrémenter le paramètre `?v=` dans toutes les pages.
 - Articles (`public/insights/<slug>.html`) : repris des posts LinkedIn de Lumax Consulting. Garder le texte du post, n'ajouter que titre, chapô, intertitres et encadré « L'essentiel » fidèles au post. Pour un nouvel article : copier un article existant, mettre à jour ses données structurées (Article + fil d'Ariane), puis ajouter la carte dans `insights/index.html`, la section Insights de l'accueil, `sitemap.xml` et `llms.txt`.
 - SEO/GEO : chaque page porte un bloc JSON-LD `@graph` (organisation, Benoit Maillard, site, plus le type propre à la page) et l'image de partage `/assets/img/og-lumax.png`.
+- `public/googleb01d8e7fcd13bc5a.html` : fichier de validation Google Search Console. Ne jamais le supprimer ni le modifier.
