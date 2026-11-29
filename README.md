@@ -7,9 +7,12 @@ Code source du site [lumax-consulting.fr](https://lumax-consulting.fr) : conseil
 ```
 .
 ├── public/                  Le site en ligne (seul dossier déployé chez OVH)
-│   ├── index.html           Accueil, mentions légales et politique de confidentialité
+│   ├── index.html           Accueil (services, approche, à propos, insights, contact)
 │   ├── freelances.html      Vivier freelance et formulaire de candidature
-│   ├── references.html      Cas clients anonymisés et témoignages
+│   ├── references.html      Cas clients anonymisés (filtrables) et témoignages
+│   ├── mentions-legales.html, confidentialite.html
+│   ├── assets/css/site.css  Charte v2 « Cockpit », commune à toutes les pages
+│   ├── assets/js/site.js    Menu mobile, apparitions, formulaires AJAX, filtres
 │   ├── send.php             Traitement du formulaire de contact
 │   ├── candidature.php      Traitement des candidatures (upload de CV)
 │   ├── sitemap.xml, robots.txt, site.webmanifest
@@ -27,18 +30,21 @@ Code source du site [lumax-consulting.fr](https://lumax-consulting.fr) : conseil
 
 - HTML, CSS et JavaScript sans framework ni étape de build
 - PHP 7.4+ pour les formulaires (fonction `mail()`, extension `fileinfo`)
-- Polices Google Fonts : Fraunces, Manrope, JetBrains Mono
+- Charte v2 « Cockpit » : fond encre #07090F, violet #8B5FFC, cyan #5BC0EB
+- Polices Google Fonts : Space Grotesk, JetBrains Mono
 - Hébergement mutualisé OVH
 
 ## Travailler sur le site
 
 - `main` correspond à la production : un push qui touche `public/` déclenche le déploiement.
 - Les nouvelles versions se préparent sur une branche (par exemple `v2`), puis passent par une pull request avant fusion dans `main`.
-- Pour prévisualiser en local :
+- Pour prévisualiser en local (PHP nécessaire pour tester les formulaires) :
 
 ```bash
 php -S localhost:8000 -t public
 ```
+
+Sans PHP, `python3 -m http.server 8000 --directory public` suffit pour l'affichage.
 
 ## Déploiement
 

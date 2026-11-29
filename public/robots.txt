@@ -9,6 +9,7 @@ Allow: /
 
 # Bloquer l'accès au script PHP de traitement (non indexable)
 Disallow: /send.php
+Disallow: /candidature.php
 
 # Bloquer l'accès à d'éventuels dossiers techniques
 Disallow: /stats/

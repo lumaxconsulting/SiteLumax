@@ -1,1213 +1,335 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Rejoignez notre vivier freelance — Lumax Consulting</title>
-<meta name="description" content="Experts IT indépendants : architectes, chefs de projet, ingénieurs. Rejoignez le vivier Lumax Consulting et accédez à des missions stratégiques auprès de grands comptes." />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rejoindre le vivier freelance — Lumax Consulting</title>
+<meta name="description" content="Experts IT indépendants : architectes, chefs de projet, ingénieurs. Rejoignez le vivier Lumax Consulting et accédez à des missions stratégiques auprès de grands comptes.">
+<link rel="canonical" href="https://lumax-consulting.fr/freelances.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rejoindre le vivier freelance — Lumax Consulting">
+<meta property="og:description" content="Experts IT indépendants : architectes, chefs de projet, ingénieurs. Rejoignez le vivier Lumax Consulting et accédez à des missions stratégiques auprès de grands comptes.">
+<meta property="og:url" content="https://lumax-consulting.fr/freelances.html">
+<meta property="og:locale" content="fr_FR">
 
-<!-- ═══════════ FAVICONS ═══════════ -->
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-<link rel="shortcut icon" href="/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<link rel="manifest" href="/site.webmanifest" />
-<meta name="theme-color" content="#0B1220" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#07090F">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
 
-<!-- ═══════════ MATOMO ANALYTICS ═══════════ -->
-<script>
-  var _paq = window._paq = window._paq || [];
-  _paq.push(['disableCookies']);
-  _paq.push(['setDoNotTrack', true]);
-  _paq.push(['trackPageView']);
-  _paq.push(['enableLinkTracking']);
-  (function() {
-    var u = "https://stats.lumax-consulting.fr/";
-    _paq.push(['setTrackerUrl', u + 'matomo.php']);
-    _paq.push(['setSiteId', '1']);
-    var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
-    g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
-  })();
-</script>
 
-<style>
-  :root {
-    --ink: #0B1220;
-    --ink-2: #111A2E;
-    --ink-3: #1A2540;
-    --paper: #F5F1EA;
-    --paper-2: #ECE5D8;
-    --sand: #D9CFBB;
-    --copper: #C08457;
-    --copper-bright: #E6A06B;
-    --accent: #6BA3C5;
-    --line: rgba(245, 241, 234, 0.12);
-    --line-strong: rgba(245, 241, 234, 0.25);
-    --text-muted: rgba(245, 241, 234, 0.65);
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--ink);
-    color: var(--paper);
-    font-family: 'Manrope', sans-serif;
-    font-weight: 400;
-    line-height: 1.6;
-    overflow-x: hidden;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  h1, h2, h3, h4 {
-    font-family: 'Fraunces', serif;
-    font-weight: 400;
-    letter-spacing: -0.02em;
-    line-height: 1.05;
-  }
-  .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
-  a { color: inherit; text-decoration: none; }
-
-  /* ─────────── NAVIGATION ─────────── */
-  nav.top {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    z-index: 100;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1.5rem 3rem;
-    background: rgba(11, 18, 32, 0.85);
-    backdrop-filter: blur(20px);
-    border-bottom: 1px solid var(--line);
-  }
-  nav.top .logo {
-    font-family: 'Fraunces', serif;
-    font-size: 1.4rem;
-    font-weight: 500;
-    letter-spacing: -0.02em;
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  nav.top .logo .dot {
-    width: 10px; height: 10px;
-    background: var(--copper);
-    border-radius: 50%;
-    box-shadow: 0 0 20px var(--copper-bright);
-  }
-  nav.top ul {
-    display: flex;
-    list-style: none;
-    gap: 2.5rem;
-  }
-  nav.top ul a {
-    font-size: 0.9rem;
-    font-weight: 500;
-    position: relative;
-    padding: 0.3rem 0;
-    transition: color 0.3s;
-  }
-  nav.top ul a::after {
-    content: '';
-    position: absolute;
-    bottom: 0; left: 0;
-    width: 0; height: 1px;
-    background: var(--copper);
-    transition: width 0.4s ease;
-  }
-  nav.top ul a:hover::after,
-  nav.top ul a.active::after { width: 100%; }
-  nav.top ul a.active { color: var(--copper-bright); }
-  nav.top .cta {
-    padding: 0.7rem 1.4rem;
-    border: 1px solid var(--copper);
-    color: var(--copper-bright);
-    border-radius: 2px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    transition: all 0.3s;
-  }
-  nav.top .cta:hover {
-    background: var(--copper);
-    color: var(--ink);
-  }
-  .burger { display: none; cursor: pointer; width: 28px; flex-direction: column; gap: 5px; }
-  .burger span { display: block; height: 2px; background: var(--paper); transition: 0.3s; }
-
-  /* ─────────── HERO ─────────── */
-  .hero {
-    min-height: 75vh;
-    padding: 10rem 3rem 5rem;
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    overflow: hidden;
-  }
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    background:
-      radial-gradient(ellipse at 20% 30%, rgba(192, 132, 87, 0.18) 0%, transparent 50%),
-      radial-gradient(ellipse at 85% 70%, rgba(107, 163, 197, 0.12) 0%, transparent 50%);
-    z-index: 0;
-  }
-  .hero-grid {
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(var(--line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size: 80px 80px;
-    mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
-    opacity: 0.4;
-    z-index: 0;
-  }
-  .hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 1400px;
-    margin: 0 auto;
-    width: 100%;
-  }
-  .hero-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.7rem;
-    padding: 0.5rem 1rem;
-    border: 1px solid var(--line-strong);
-    border-radius: 50px;
-    margin-bottom: 2.5rem;
-    animation: fadeUp 0.8s ease;
-  }
-  .hero-tag .pulse {
-    width: 8px; height: 8px;
-    background: var(--copper);
-    border-radius: 50%;
-    animation: pulse 2s infinite;
-  }
-  @keyframes pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.5; transform: scale(1.3); }
-  }
-  .hero h1 {
-    font-size: clamp(2.8rem, 6.5vw, 5.5rem);
-    margin-bottom: 2rem;
-    max-width: 1100px;
-    animation: fadeUp 1s ease 0.1s backwards;
-  }
-  .hero h1 em {
-    font-style: italic;
-    color: var(--copper-bright);
-    font-weight: 300;
-  }
-  .hero-desc {
-    font-size: 1.2rem;
-    color: var(--text-muted);
-    max-width: 680px;
-    margin-bottom: 3rem;
-    animation: fadeUp 1s ease 0.3s backwards;
-  }
-  .hero-actions {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-    animation: fadeUp 1s ease 0.5s backwards;
-  }
-  .btn {
-    padding: 1.1rem 2.2rem;
-    border-radius: 2px;
-    font-weight: 600;
-    font-size: 0.95rem;
-    transition: all 0.4s cubic-bezier(.2,.8,.2,1);
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
-    cursor: pointer;
-    border: none;
-    font-family: inherit;
-  }
-  .btn-primary {
-    background: var(--copper);
-    color: var(--ink);
-  }
-  .btn-primary:hover {
-    background: var(--copper-bright);
-    transform: translateY(-2px);
-    box-shadow: 0 10px 30px rgba(192, 132, 87, 0.3);
-  }
-  .btn-secondary {
-    background: transparent;
-    color: var(--paper);
-    border: 1px solid var(--line-strong);
-  }
-  .btn-secondary:hover {
-    border-color: var(--paper);
-    background: rgba(245, 241, 234, 0.05);
-  }
-  .btn .arrow { transition: transform 0.3s; }
-  .btn:hover .arrow { transform: translateX(4px); }
-
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(30px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  /* ─────────── Sections génériques ─────────── */
-  section { padding: 7rem 3rem; position: relative; }
-  .container { max-width: 1400px; margin: 0 auto; }
-  .section-head {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 4rem;
-    margin-bottom: 5rem;
-    align-items: end;
-  }
-  .section-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
-    color: var(--copper-bright);
-    margin-bottom: 1rem;
-  }
-  .section-label::before {
-    content: '';
-    width: 30px; height: 1px;
-    background: var(--copper);
-  }
-  .section-title {
-    font-size: clamp(2.2rem, 4.5vw, 4rem);
-  }
-  .section-title em {
-    font-style: italic;
-    color: var(--copper-bright);
-    font-weight: 300;
-  }
-  .section-intro {
-    font-size: 1.1rem;
-    color: var(--text-muted);
-    max-width: 560px;
-  }
-
-  /* ─────────── POURQUOI NOUS ─────────── */
-  .why {
-    background: var(--ink-2);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-  }
-  .why-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
-  }
-  .why-card {
-    padding: 2.5rem 2rem;
-    border: 1px solid var(--line);
-    background: var(--ink);
-    transition: all 0.4s;
-    position: relative;
-  }
-  .why-card:hover {
-    border-color: var(--copper);
-    transform: translateY(-6px);
-  }
-  .why-card .num {
-    font-family: 'Fraunces', serif;
-    font-style: italic;
-    font-size: 3rem;
-    color: var(--copper);
-    line-height: 1;
-    margin-bottom: 1.5rem;
-    opacity: 0.6;
-  }
-  .why-card h3 {
-    font-size: 1.5rem;
-    margin-bottom: 0.8rem;
-    font-weight: 400;
-  }
-  .why-card p {
-    color: var(--text-muted);
-    font-size: 0.98rem;
-    line-height: 1.6;
-  }
-
-  /* ─────────── PROFILS RECHERCHÉS ─────────── */
-  .profiles-list {
-    display: flex;
-    flex-direction: column;
-  }
-  .profile-row {
-    display: grid;
-    grid-template-columns: 80px 1fr 2fr 100px;
-    gap: 3rem;
-    padding: 2.5rem 0;
-    border-top: 1px solid var(--line);
-    align-items: center;
-    transition: all 0.3s;
-  }
-  .profile-row:last-child { border-bottom: 1px solid var(--line); }
-  .profile-row:hover {
-    padding-left: 1rem;
-  }
-  .profile-row:hover h3 { color: var(--copper-bright); }
-  .profile-row .num {
-    font-family: 'Fraunces', serif;
-    font-size: 1.2rem;
-    color: var(--copper);
-    font-style: italic;
-  }
-  .profile-row h3 {
-    font-size: 1.6rem;
-    font-weight: 400;
-    transition: color 0.3s;
-  }
-  .profile-row .tags {
-    color: var(--text-muted);
-    font-size: 0.95rem;
-  }
-  .profile-row .tags span {
-    display: inline-block;
-    padding: 0.3rem 0.8rem;
-    margin: 0.2rem 0.3rem 0.2rem 0;
-    border: 1px solid var(--line-strong);
-    border-radius: 50px;
-    font-size: 0.8rem;
-  }
-  .profile-row .level {
-    text-align: right;
-    font-size: 0.85rem;
-    color: var(--copper-bright);
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-  }
-
-  /* ─────────── COMMENT ÇA MARCHE ─────────── */
-  .process {
-    background: var(--ink-2);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-  }
-  .process-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 2rem;
-    margin-top: 4rem;
-  }
-  .process-step {
-    padding: 2.5rem 1.5rem;
-    border: 1px solid var(--line);
-    background: var(--ink);
-    position: relative;
-    transition: all 0.4s;
-  }
-  .process-step:hover {
-    border-color: var(--copper);
-    transform: translateY(-6px);
-  }
-  .process-step .step-num {
-    font-family: 'Fraunces', serif;
-    font-style: italic;
-    font-size: 4rem;
-    color: var(--copper);
-    line-height: 1;
-    margin-bottom: 1.5rem;
-    opacity: 0.4;
-  }
-  .process-step h4 {
-    font-size: 1.4rem;
-    margin-bottom: 0.8rem;
-  }
-  .process-step p {
-    color: var(--text-muted);
-    font-size: 0.92rem;
-    line-height: 1.55;
-  }
-
-  /* ─────────── FORMULAIRE CANDIDATURE ─────────── */
-  .application-section {
-    background: var(--ink);
-  }
-  .application-form-wrap {
-    max-width: 880px;
-    margin: 0 auto;
-    padding: 3.5rem 3rem;
-    border: 1px solid var(--line-strong);
-    background: var(--ink-2);
-    position: relative;
-  }
-  .application-form-wrap::before {
-    content: '';
-    position: absolute;
-    top: -1px; left: -1px;
-    width: 50px; height: 50px;
-    border-top: 2px solid var(--copper);
-    border-left: 2px solid var(--copper);
-  }
-  .application-form-wrap::after {
-    content: '';
-    position: absolute;
-    bottom: -1px; right: -1px;
-    width: 50px; height: 50px;
-    border-bottom: 2px solid var(--copper);
-    border-right: 2px solid var(--copper);
-  }
-
-  form {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-  }
-  .form-section {
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--line);
-  }
-  .form-section:last-of-type { border-bottom: none; padding-bottom: 0; }
-  .form-section h4 {
-    font-size: 0.9rem;
-    color: var(--copper-bright);
-    margin-bottom: 1.5rem;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    font-family: 'Manrope', sans-serif;
-    font-weight: 600;
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  .form-section h4::before {
-    content: '';
-    width: 20px; height: 1px;
-    background: var(--copper);
-  }
-  .form-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-    margin-bottom: 1.3rem;
-  }
-  .form-row:last-child { margin-bottom: 0; }
-  .field { position: relative; }
-  .field label {
-    display: block;
-    font-size: 0.75rem;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    margin-bottom: 0.6rem;
-  }
-  .field input, .field textarea, .field select {
-    width: 100%;
-    background: transparent;
-    border: none;
-    border-bottom: 1px solid var(--line-strong);
-    padding: 0.8rem 0;
-    color: var(--paper);
-    font-family: inherit;
-    font-size: 1rem;
-    transition: border-color 0.3s;
-  }
-  .field select {
-    appearance: none;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path fill='%23C08457' d='M6 9L1 4h10z'/></svg>");
-    background-repeat: no-repeat;
-    background-position: right 0.5rem center;
-  }
-  .field select option { background: var(--ink); color: var(--paper); }
-  .field input:focus, .field textarea:focus, .field select:focus {
-    outline: none;
-    border-bottom-color: var(--copper);
-  }
-  .field textarea { resize: vertical; min-height: 100px; }
-
-  /* CV upload design */
-  .field-cv {
-    border: 1px dashed var(--line-strong);
-    padding: 1.8rem 1.5rem;
-    text-align: center;
-    transition: all 0.3s;
-    cursor: pointer;
-    position: relative;
-  }
-  .field-cv:hover {
-    border-color: var(--copper);
-    background: rgba(192, 132, 87, 0.05);
-  }
-  .field-cv input[type="file"] {
-    position: absolute;
-    opacity: 0;
-    inset: 0;
-    cursor: pointer;
-    width: 100%;
-    height: 100%;
-    padding: 0;
-  }
-  .field-cv .icon {
-    font-size: 1.8rem;
-    color: var(--copper-bright);
-    margin-bottom: 0.8rem;
-    display: block;
-  }
-  .field-cv .label-text {
-    color: var(--paper);
-    font-size: 0.95rem;
-    font-weight: 500;
-    margin-bottom: 0.3rem;
-  }
-  .field-cv .hint {
-    color: var(--text-muted);
-    font-size: 0.8rem;
-  }
-  .field-cv.has-file { border-style: solid; border-color: var(--copper); background: rgba(192, 132, 87, 0.08); }
-  .field-cv.has-file .label-text { color: var(--copper-bright); }
-
-  /* Checkbox technos (multi-select) */
-  .tech-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.6rem 1rem;
-    margin-top: 0.5rem;
-  }
-  .tech-item {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    cursor: pointer;
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    transition: color 0.2s;
-  }
-  .tech-item:hover { color: var(--paper); }
-  .tech-item input { width: auto; accent-color: var(--copper); }
-
-  .checkbox-field {
-    display: flex;
-    gap: 0.8rem;
-    align-items: flex-start;
-    font-size: 0.85rem;
-    color: var(--text-muted);
-  }
-  .checkbox-field input { width: auto; margin-top: 4px; accent-color: var(--copper); }
-
-  .form-submit { margin-top: 1rem; align-self: flex-start; }
-  .form-success, .form-error {
-    padding: 1.2rem;
-    font-size: 0.95rem;
-    display: none;
-  }
-  .form-success {
-    background: rgba(192, 132, 87, 0.15);
-    border-left: 3px solid var(--copper);
-    color: var(--copper-bright);
-  }
-  .form-error {
-    background: rgba(220, 80, 80, 0.15);
-    border-left: 3px solid #DC5050;
-    color: #FF9E9E;
-  }
-  .form-success.active, .form-error.active { display: block; animation: fadeUp 0.5s ease; }
-
-  /* ─────────── FOOTER ─────────── */
-  footer {
-    background: var(--ink-2);
-    border-top: 1px solid var(--line);
-    padding: 5rem 3rem 2rem;
-  }
-  .footer-grid {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr 1fr;
-    gap: 3rem;
-    margin-bottom: 4rem;
-  }
-  .footer-brand .logo {
-    font-family: 'Fraunces', serif;
-    font-size: 2rem;
-    font-weight: 400;
-    margin-bottom: 1rem;
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  .footer-brand .logo .dot {
-    width: 12px; height: 12px;
-    background: var(--copper);
-    border-radius: 50%;
-  }
-  .footer-brand p {
-    color: var(--text-muted);
-    max-width: 320px;
-    font-size: 0.95rem;
-  }
-  .footer-col h5 {
-    font-family: 'Manrope', sans-serif;
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    color: var(--copper-bright);
-    margin-bottom: 1.5rem;
-    font-weight: 600;
-  }
-  .footer-col ul { list-style: none; }
-  .footer-col li { margin-bottom: 0.7rem; }
-  .footer-col a {
-    color: var(--text-muted);
-    font-size: 0.95rem;
-    transition: color 0.3s;
-  }
-  .footer-col a:hover { color: var(--copper-bright); }
-  .footer-bottom {
-    display: flex;
-    justify-content: space-between;
-    padding-top: 2rem;
-    border-top: 1px solid var(--line);
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    flex-wrap: wrap;
-    gap: 1rem;
-  }
-
-  /* ─────────── RESPONSIVE ─────────── */
-  @media (max-width: 1024px) {
-    .section-head { grid-template-columns: 1fr; gap: 1.5rem; }
-    .why-grid { grid-template-columns: 1fr; }
-    .process-grid { grid-template-columns: repeat(2, 1fr); }
-    .footer-grid { grid-template-columns: 1fr 1fr; }
-    .profile-row { grid-template-columns: 50px 1fr 2fr 80px; gap: 1.5rem; }
-    .tech-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 768px) {
-    nav.top { padding: 1rem 1.5rem; }
-    nav.top ul { display: none; position: fixed; top: 70px; left: 0; right: 0; flex-direction: column; background: var(--ink-2); padding: 2rem; border-bottom: 1px solid var(--line); }
-    nav.top ul.open { display: flex; }
-    nav.top .cta { display: none; }
-    .burger { display: flex; }
-    section { padding: 4rem 1.5rem; }
-    .hero { padding: 8rem 1.5rem 4rem; }
-    .form-row { grid-template-columns: 1fr; }
-    .process-grid { grid-template-columns: 1fr; }
-    .footer-grid { grid-template-columns: 1fr; }
-    .application-form-wrap { padding: 2rem 1.5rem; }
-    .profile-row { grid-template-columns: 1fr; gap: 0.5rem; }
-    .profile-row .level { text-align: left; margin-top: 0.5rem; }
-    .profile-row h3 { font-size: 1.3rem; }
-    .tech-grid { grid-template-columns: 1fr; }
-    footer { padding: 3rem 1.5rem 2rem; }
-  }
-
-  /* Reveal on scroll */
-  .reveal {
-    opacity: 0;
-    transform: translateY(40px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-  }
-  .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-</style>
 </head>
 <body>
+<a class="skip-link" href="#main">Aller au contenu</a>
 
-<!-- ══════════ NAV ══════════ -->
-<nav class="top">
-  <a href="/" class="logo"><span class="dot"></span>Lumax <em style="font-style:italic;font-weight:300">Consulting</em></a>
-  <ul id="navList">
-    <li><a href="/#about">À propos</a></li>
-    <li><a href="/#services">Services</a></li>
-    <li><a href="/#approche">Approche</a></li>
-    <li><a href="/#insights">Insights</a></li>
-    <li><a href="/freelances.html" class="active">Freelances</a></li>
-    <li><a href="/#contact">Contact</a></li>
-  </ul>
-  <a href="#candidature" class="cta">Candidater →</a>
-  <div class="burger" onclick="document.getElementById('navList').classList.toggle('open')">
-    <span></span><span></span><span></span>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo" aria-label="Lumax Consulting, accueil">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect width="24" height="24" rx="6" fill="url(#lg)"/>
+        <path d="M7 7v10h10" stroke="#fff" stroke-width="2" stroke-linecap="square"/>
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#8B5FFC"/><stop offset="1" stop-color="#5BC0EB"/></linearGradient></defs>
+      </svg>
+      Lumax <small>Consulting</small>
+    </a>
+    <nav aria-label="Navigation principale" style="flex:1">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#approche">Approche</a></li>
+        <li><a href="/references.html">Références</a></li>
+        <li><a href="/#insights">Insights</a></li>
+        <li><a href="/freelances.html" aria-current="page">Freelances</a></li>
+        <li><a href="/#a-propos">À propos</a></li>
+      </ul>
+    </nav>
+    <a href="#candidature" class="nav-cta">Candidater</a>
+    <button class="burger" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Ouvrir le menu"><span></span></button>
   </div>
-</nav>
+</header>
 
-<!-- ══════════ HERO ══════════ -->
+<main id="main">
+
 <section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-content">
-    <div class="hero-tag">
-      <span class="pulse"></span>
-      <span class="mono">Vivier freelance · Experts IT</span>
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow"><span class="dot-live" aria-hidden="true"></span>Vivier freelance · Experts IT</span>
+      <h1>Rejoignez le vivier des <span class="grad">experts IT</span> que nous recommandons.</h1>
+      <p class="hero-lead">Vous êtes architecte, chef de projet, ingénieur ou consultant indépendant ? Nous mobilisons régulièrement des profils freelance pour accompagner nos clients grands comptes sur des missions stratégiques.</p>
+      <div class="hero-actions">
+        <a href="#candidature" class="btn btn-primary">Candidater au vivier</a>
+        <a href="#profils" class="btn btn-ghost">Profils recherchés</a>
+      </div>
     </div>
-    <h1>
-      Rejoignez le vivier<br>
-      <em>des experts IT</em><br>
-      que nous recommandons.
-    </h1>
-    <p class="hero-desc">
-      Vous êtes architecte, chef de projet, ingénieur ou consultant indépendant ? Nous mobilisons régulièrement des profils freelance pour accompagner nos clients grands comptes sur des missions stratégiques.
-    </p>
-    <div class="hero-actions">
-      <a href="#candidature" class="btn btn-primary">Candidater au vivier <span class="arrow">→</span></a>
-      <a href="#profils" class="btn btn-secondary">Profils recherchés</a>
-    </div>
+    <aside class="panel" aria-label="Le parcours de candidature en bref">
+      <div class="panel-head">
+        <span class="panel-title">Candidature · en bref</span>
+        <span class="panel-status"><span class="dot-live" aria-hidden="true"></span>ouvert</span>
+      </div>
+      <dl class="metrics">
+        <div class="metric"><dt>temps pour candidater</dt><dd>5 min</dd></div>
+        <div class="metric"><dt>réponse si pertinent</dt><dd>7 jours</dd></div>
+        <div class="metric"><dt>création de compte</dt><dd>aucune</dd></div>
+        <div class="metric"><dt>interlocuteur</dt><dd>unique</dd></div>
+      </dl>
+      <div class="panel-foot"><span>CV : PDF ou Word, 5 Mo max.</span><span>RGPD</span></div>
+    </aside>
   </div>
 </section>
 
-<!-- ══════════ POURQUOI NOUS ══════════ -->
-<section class="why">
-  <div class="container">
+<section class="section">
+  <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <span class="section-label mono">Pourquoi nous</span>
-        <h2 class="section-title">Un partenaire<br><em>exigeant</em>, pas un intermédiaire.</h2>
+        <span class="kicker">Pourquoi nous</span>
+        <h2>Un partenaire exigeant, pas un intermédiaire.</h2>
       </div>
-      <p class="section-intro">
-        Nous ne sommes ni une plateforme, ni un portail d'annonces. Nous recommandons individuellement chaque profil aux directions IT qui nous font confiance.
-      </p>
+      <p>Nous ne sommes ni une plateforme, ni un portail d'annonces. Nous recommandons individuellement chaque profil aux directions IT qui nous font confiance.</p>
     </div>
-
-    <div class="why-grid">
-      <div class="why-card reveal">
-        <div class="num">i</div>
+    <div class="grid-3">
+      <article class="card card-featured reveal">
         <h3>Missions stratégiques</h3>
-        <p>Nous plaçons nos experts sur des missions à forte valeur ajoutée — pas du support de niveau 1 ni de la maintenance. Des sujets qui font avancer la carrière.</p>
-      </div>
-      <div class="why-card reveal">
-        <div class="num">ii</div>
+        <p>Nous plaçons nos experts sur des missions à forte valeur ajoutée, pas du support de niveau 1 ni de la maintenance. Des sujets qui font avancer une carrière.</p>
+      </article>
+      <article class="card reveal">
         <h3>Relation directe</h3>
-        <p>Pas de chaîne d'intermédiaires. Un seul interlocuteur Lumax suit votre profil, comprend vos contraintes, défend vos conditions auprès du client.</p>
-      </div>
-      <div class="why-card reveal">
-        <div class="num">iii</div>
+        <p>Pas de chaîne d'intermédiaires. Un seul interlocuteur Lumax suit votre profil, comprend vos contraintes et défend vos conditions auprès du client.</p>
+      </article>
+      <article class="card reveal">
         <h3>Sélection rigoureuse</h3>
-        <p>Nous ne référençons que les profils que nous recommanderions nous-même. En contrepartie, nous garantissons la qualité auprès du client — et votre crédibilité s'en trouve renforcée.</p>
-      </div>
+        <p>Nous ne référençons que les profils que nous recommanderions nous-mêmes. En contrepartie, nous garantissons la qualité auprès du client, et votre crédibilité s'en trouve renforcée.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ══════════ PROFILS RECHERCHÉS ══════════ -->
-<section id="profils">
-  <div class="container">
+<section class="section" id="profils">
+  <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <span class="section-label mono">Profils recherchés</span>
-        <h2 class="section-title">Les expertises<br>que nous <em>mobilisons</em>.</h2>
+        <span class="kicker">Profils recherchés</span>
+        <h2>Les expertises que nous mobilisons.</h2>
       </div>
-      <p class="section-intro">
-        Tous les profils techniques et stratégiques qui gravitent autour des infrastructures IT et de la transformation. Si vous ne vous reconnaissez pas exactement, candidatez tout de même — nos besoins évoluent.
-      </p>
+      <p>Tous les profils techniques et stratégiques autour des infrastructures IT et de la transformation. Si vous ne vous reconnaissez pas exactement, candidatez tout de même : nos besoins évoluent.</p>
     </div>
-
-    <div class="profiles-list">
-
-      <div class="profile-row reveal">
-        <span class="num">01/</span>
+    <div class="profiles">
+      <article class="card profile reveal">
         <h3>Architecte IT / Cloud</h3>
-        <div class="tags">
-          <span>AWS</span><span>Azure</span><span>GCP</span><span>Kubernetes</span><span>Terraform</span><span>Hybride</span>
-        </div>
-        <div class="level">Senior</div>
-      </div>
-
-      <div class="profile-row reveal">
-        <span class="num">02/</span>
+        <ul class="tags"><li class="tag">AWS</li><li class="tag">Azure</li><li class="tag">GCP</li><li class="tag">Kubernetes</li><li class="tag">Terraform</li><li class="tag">Hybride</li></ul>
+        <span class="level">Senior</span>
+      </article>
+      <article class="card profile reveal">
         <h3>Chef de projet IT / PMO</h3>
-        <div class="tags">
-          <span>Transformation</span><span>Agile</span><span>SAFe</span><span>Migration</span><span>PMO</span>
-        </div>
-        <div class="level">Confirmé / Senior</div>
-      </div>
-
-      <div class="profile-row reveal">
-        <span class="num">03/</span>
+        <ul class="tags"><li class="tag">Transformation</li><li class="tag">Agile</li><li class="tag">SAFe</li><li class="tag">Migration</li><li class="tag">PMO</li></ul>
+        <span class="level">Confirmé / Senior</span>
+      </article>
+      <article class="card profile reveal">
         <h3>Ingénieur DevOps / SRE</h3>
-        <div class="tags">
-          <span>CI/CD</span><span>Ansible</span><span>Terraform</span><span>Observabilité</span><span>FinOps</span>
-        </div>
-        <div class="level">Confirmé / Senior</div>
-      </div>
-
-      <div class="profile-row reveal">
-        <span class="num">04/</span>
-        <h3>Expert Sécurité / Cybersécurité</h3>
-        <div class="tags">
-          <span>RSSI</span><span>SOC</span><span>PCI-DSS</span><span>ISO 27001</span><span>NIS2</span>
-        </div>
-        <div class="level">Senior</div>
-      </div>
-
-      <div class="profile-row reveal">
-        <span class="num">05/</span>
-        <h3>Expert Data / IA</h3>
-        <div class="tags">
-          <span>Data Engineering</span><span>MLOps</span><span>GenAI</span><span>Gouvernance</span>
-        </div>
-        <div class="level">Confirmé / Senior</div>
-      </div>
-
-      <div class="profile-row reveal">
-        <span class="num">06/</span>
-        <h3>Consultant Infrastructure</h3>
-        <div class="tags">
-          <span>Datacenter</span><span>Réseau</span><span>Virtualisation</span><span>Stockage</span><span>Sauvegarde</span>
-        </div>
-        <div class="level">Senior / Expert</div>
-      </div>
-
+        <ul class="tags"><li class="tag">CI/CD</li><li class="tag">Ansible</li><li class="tag">Terraform</li><li class="tag">Observabilité</li><li class="tag">FinOps</li></ul>
+        <span class="level">Confirmé / Senior</span>
+      </article>
+      <article class="card profile reveal">
+        <h3>Expert sécurité / cybersécurité</h3>
+        <ul class="tags"><li class="tag">RSSI</li><li class="tag">SOC</li><li class="tag">PCI-DSS</li><li class="tag">ISO 27001</li><li class="tag">NIS2</li></ul>
+        <span class="level">Senior</span>
+      </article>
+      <article class="card profile reveal">
+        <h3>Expert data / IA</h3>
+        <ul class="tags"><li class="tag">Data engineering</li><li class="tag">MLOps</li><li class="tag">GenAI</li><li class="tag">Gouvernance</li></ul>
+        <span class="level">Confirmé / Senior</span>
+      </article>
+      <article class="card profile reveal">
+        <h3>Consultant infrastructure</h3>
+        <ul class="tags"><li class="tag">Datacenter</li><li class="tag">Réseau</li><li class="tag">Virtualisation</li><li class="tag">Stockage</li><li class="tag">Sauvegarde</li></ul>
+        <span class="level">Senior / Expert</span>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ══════════ COMMENT ÇA MARCHE ══════════ -->
-<section class="process">
-  <div class="container">
+<section class="section">
+  <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <span class="section-label mono">Comment ça marche</span>
-        <h2 class="section-title">Du formulaire<br>à la <em>mission</em>.</h2>
+        <span class="kicker">Comment ça marche</span>
+        <h2>Du formulaire à la mission.</h2>
       </div>
-      <p class="section-intro">
-        Un processus simple, transparent et respectueux de votre temps.
-      </p>
+      <p>Un processus simple, transparent et respectueux de votre temps.</p>
     </div>
-
-    <div class="process-grid">
-      <div class="process-step reveal">
-        <div class="step-num">i</div>
-        <h4>Candidature</h4>
-        <p>Vous remplissez le formulaire en 5 minutes et joignez votre CV. Aucune création de compte requise.</p>
-      </div>
-      <div class="process-step reveal">
-        <div class="step-num">ii</div>
-        <h4>Qualification</h4>
-        <p>Nous étudions votre profil et vous recontactons sous 7 jours ouvrés pour un premier échange si pertinent.</p>
-      </div>
-      <div class="process-step reveal">
-        <div class="step-num">iii</div>
-        <h4>Référencement</h4>
-        <p>Une fois validé, vous intégrez notre vivier actif et recevez des propositions de mission alignées avec votre profil.</p>
-      </div>
-      <div class="process-step reveal">
-        <div class="step-num">iv</div>
-        <h4>Mission</h4>
-        <p>Nous vous accompagnons sur tout le cycle : cadrage, contractualisation, onboarding et suivi de mission.</p>
-      </div>
-    </div>
+    <ol class="steps" style="list-style:none">
+      <li class="card step reveal"><h3>Candidature</h3><p>Vous remplissez le formulaire en 5 minutes et joignez votre CV. Aucune création de compte.</p></li>
+      <li class="card step reveal"><h3>Qualification</h3><p>Nous étudions votre profil et vous recontactons sous 7 jours ouvrés pour un premier échange si c'est pertinent.</p></li>
+      <li class="card step reveal"><h3>Référencement</h3><p>Une fois validé, vous intégrez notre vivier actif et recevez des propositions de mission alignées avec votre profil.</p></li>
+      <li class="card step reveal"><h3>Mission</h3><p>Nous vous accompagnons sur tout le cycle : cadrage, contractualisation, intégration et suivi de mission.</p></li>
+    </ol>
   </div>
 </section>
 
-<!-- ══════════ FORMULAIRE CANDIDATURE ══════════ -->
-<section class="application-section" id="candidature">
-  <div class="container">
+<section class="section" id="candidature">
+  <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <span class="section-label mono">Candidature</span>
-        <h2 class="section-title">Rejoignez<br>le <em>vivier</em>.</h2>
+        <span class="kicker">Candidature</span>
+        <h2>Rejoignez le vivier.</h2>
       </div>
-      <p class="section-intro">
-        Remplissez le formulaire ci-dessous. Nous revenons vers vous sous 7 jours ouvrés si votre profil correspond à l'un de nos besoins.
-      </p>
+      <p>Nous revenons vers vous sous 7 jours ouvrés si votre profil correspond à l'un de nos besoins.</p>
     </div>
 
-    <div class="application-form-wrap reveal">
-      <form id="applicationForm" onsubmit="return submitApplication(event)" enctype="multipart/form-data">
+    <form class="card form reveal" data-endpoint="candidature.php" data-success="Candidature envoyée. Nous revenons vers vous sous 7 jours ouvrés si votre profil correspond à l'un de nos besoins." enctype="multipart/form-data" style="max-width:62rem">
+      <div class="honeypot" aria-hidden="true">
+        <label for="website_f">Ne pas remplir</label>
+        <input type="text" id="website_f" name="website" tabindex="-1" autocomplete="off">
+      </div>
 
-        <!-- Honeypot -->
-        <div style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true">
-          <label for="website_f">Ne pas remplir</label>
-          <input type="text" id="website_f" name="website" tabindex="-1" autocomplete="off" />
+      <fieldset>
+        <legend>Identité</legend>
+        <div class="row">
+          <div class="field"><label for="firstname">Prénom *</label><input type="text" id="firstname" name="firstname" autocomplete="given-name" required></div>
+          <div class="field"><label for="lastname">Nom *</label><input type="text" id="lastname" name="lastname" autocomplete="family-name" required></div>
         </div>
-
-        <!-- SECTION 1 : IDENTITÉ -->
-        <div class="form-section">
-          <h4>Identité</h4>
-          <div class="form-row">
-            <div class="field">
-              <label for="firstname">Prénom *</label>
-              <input type="text" id="firstname" name="firstname" required />
-            </div>
-            <div class="field">
-              <label for="lastname">Nom *</label>
-              <input type="text" id="lastname" name="lastname" required />
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="email">Email *</label>
-              <input type="email" id="email" name="email" required />
-            </div>
-            <div class="field">
-              <label for="phone">Téléphone *</label>
-              <input type="tel" id="phone" name="phone" required />
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="linkedin">Profil LinkedIn</label>
-              <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/..." />
-            </div>
-            <div class="field">
-              <label for="location">Localisation *</label>
-              <input type="text" id="location" name="location" placeholder="Paris, Île-de-France" required />
-            </div>
-          </div>
+        <div class="row">
+          <div class="field"><label for="email">E-mail *</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div class="field"><label for="phone">Téléphone *</label><input type="tel" id="phone" name="phone" autocomplete="tel" required></div>
         </div>
-
-        <!-- SECTION 2 : EXPERTISE -->
-        <div class="form-section">
-          <h4>Votre expertise</h4>
-          <div class="form-row">
-            <div class="field">
-              <label for="profile">Type de profil *</label>
-              <select id="profile" name="profile" required>
-                <option value="">— Sélectionnez —</option>
-                <option>Architecte IT / Cloud</option>
-                <option>Chef de projet / PMO</option>
-                <option>Ingénieur DevOps / SRE</option>
-                <option>Expert Sécurité / Cybersécurité</option>
-                <option>Expert Data / IA</option>
-                <option>Consultant Infrastructure</option>
-                <option>Autre (préciser ci-dessous)</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="experience">Années d'expérience *</label>
-              <select id="experience" name="experience" required>
-                <option value="">— Sélectionnez —</option>
-                <option>Moins de 5 ans</option>
-                <option>5 à 10 ans</option>
-                <option>10 à 15 ans</option>
-                <option>Plus de 15 ans</option>
-              </select>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="tjm">TJM indicatif (€ HT) *</label>
-              <input type="text" id="tjm" name="tjm" placeholder="ex: 850 ou 800-1000" required />
-            </div>
-            <div class="field">
-              <label for="availability">Disponibilité *</label>
-              <select id="availability" name="availability" required>
-                <option value="">— Sélectionnez —</option>
-                <option>Immédiate</option>
-                <option>Sous 1 mois</option>
-                <option>Sous 2-3 mois</option>
-                <option>Veille active (pas de recherche urgente)</option>
-              </select>
-            </div>
-          </div>
-          <div class="field" style="margin-top:1.3rem;">
-            <label>Domaines de compétences (cochez tout ce qui s'applique)</label>
-            <div class="tech-grid">
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="Cloud AWS/Azure/GCP" /> Cloud (AWS/Azure/GCP)</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="Kubernetes/Conteneurs" /> Kubernetes/Conteneurs</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="DevOps/CI-CD" /> DevOps / CI-CD</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="Datacenter/Infrastructure" /> Datacenter/Infrastructure</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="Réseau" /> Réseau</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="Sécurité/Cyber" /> Sécurité / Cyber</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="Data Engineering" /> Data Engineering</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="IA/MLOps" /> IA / MLOps</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="FinOps" /> FinOps</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="Agile/SAFe" /> Agile / SAFe</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="Management transition" /> Management de transition</label>
-              <label class="tech-item"><input type="checkbox" name="tech[]" value="Autre" /> Autre</label>
-            </div>
-          </div>
+        <div class="row">
+          <div class="field"><label for="linkedin">Profil LinkedIn</label><input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/…"></div>
+          <div class="field"><label for="location">Localisation *</label><input type="text" id="location" name="location" placeholder="Paris, Île-de-France" autocomplete="address-level2" required></div>
         </div>
+      </fieldset>
 
-        <!-- SECTION 3 : PROFIL DÉTAILLÉ -->
-        <div class="form-section">
-          <h4>Votre profil</h4>
+      <fieldset>
+        <legend>Votre expertise</legend>
+        <div class="row">
           <div class="field">
-            <label for="summary">Résumé de votre parcours (2-4 lignes) *</label>
-            <textarea id="summary" name="summary" required placeholder="Parcours, missions marquantes, secteurs d'intervention..."></textarea>
+            <label for="profile">Type de profil *</label>
+            <select id="profile" name="profile" required>
+              <option value="">Sélectionnez</option>
+              <option>Architecte IT / Cloud</option>
+              <option>Chef de projet / PMO</option>
+              <option>Ingénieur DevOps / SRE</option>
+              <option>Expert Sécurité / Cybersécurité</option>
+              <option>Expert Data / IA</option>
+              <option>Consultant Infrastructure</option>
+              <option>Autre (préciser ci-dessous)</option>
+            </select>
           </div>
-          <div class="field-cv" id="cvDropZone" style="margin-top:1.3rem;">
-            <span class="icon">↑</span>
-            <div class="label-text" id="cvLabel">Déposez votre CV ici</div>
-            <div class="hint" id="cvHint">PDF, Word — 5 Mo maximum</div>
-            <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
+          <div class="field">
+            <label for="experience">Années d'expérience *</label>
+            <select id="experience" name="experience" required>
+              <option value="">Sélectionnez</option>
+              <option>Moins de 5 ans</option>
+              <option>5 à 10 ans</option>
+              <option>10 à 15 ans</option>
+              <option>Plus de 15 ans</option>
+            </select>
           </div>
         </div>
-
-        <!-- RGPD -->
-        <div class="checkbox-field">
-          <input type="checkbox" id="rgpd" name="rgpd" value="1" required />
-          <label for="rgpd" style="text-transform:none;letter-spacing:0;color:var(--text-muted);font-size:0.85rem;margin:0;">
-            J'accepte que mes données et mon CV soient traités par Lumax Consulting pour l'évaluation de ma candidature et, si retenue, le référencement dans son vivier freelance. Conservation 3 ans maximum. <a href="/#" onclick="alert('Voir la page confidentialité sur la page d\\'accueil');return false;" style="color:var(--copper-bright);">Politique de confidentialité</a>.
-          </label>
+        <div class="row">
+          <div class="field"><label for="tjm">TJM indicatif (€ HT) *</label><input type="text" id="tjm" name="tjm" placeholder="ex. 850 ou 800-1000" required></div>
+          <div class="field">
+            <label for="availability">Disponibilité *</label>
+            <select id="availability" name="availability" required>
+              <option value="">Sélectionnez</option>
+              <option>Immédiate</option>
+              <option>Sous 1 mois</option>
+              <option>Sous 2-3 mois</option>
+              <option>Veille active (pas de recherche urgente)</option>
+            </select>
+          </div>
         </div>
-
-        <div class="form-success" id="appSuccess">
-          ✓ Candidature envoyée ! Nous revenons vers vous sous 7 jours ouvrés si votre profil correspond à l'un de nos besoins.
+        <div class="field" role="group" aria-labelledby="tech-label">
+          <span class="label" id="tech-label">Domaines de compétences (cochez tout ce qui s'applique)</span>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="tech[]" value="Cloud AWS/Azure/GCP"> Cloud (AWS/Azure/GCP)</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="Kubernetes/Conteneurs"> Kubernetes / conteneurs</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="DevOps/CI-CD"> DevOps / CI-CD</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="Datacenter/Infrastructure"> Datacenter / infrastructure</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="Réseau"> Réseau</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="Sécurité/Cyber"> Sécurité / cyber</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="Data Engineering"> Data engineering</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="IA/MLOps"> IA / MLOps</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="FinOps"> FinOps</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="Agile/SAFe"> Agile / SAFe</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="Management transition"> Management de transition</label>
+            <label class="chip"><input type="checkbox" name="tech[]" value="Autre"> Autre</label>
+          </div>
         </div>
-        <div class="form-error" id="appError">
-          ✕ <span id="appErrorText">Une erreur est survenue. Merci de réessayer.</span>
-        </div>
+      </fieldset>
 
-        <button type="submit" class="btn btn-primary form-submit" id="appSubmitBtn">
-          Envoyer ma candidature <span class="arrow">→</span>
-        </button>
-      </form>
-    </div>
+      <fieldset>
+        <legend>Votre profil</legend>
+        <div class="field"><label for="summary">Résumé de votre parcours (2 à 4 lignes) *</label><textarea id="summary" name="summary" required placeholder="Parcours, missions marquantes, secteurs d'intervention"></textarea></div>
+        <div class="dropzone" data-max-mb="5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 16V4M6 10l6-6 6 6M4 20h16"/></svg>
+          <strong>Déposez votre CV ici ou cliquez pour le choisir</strong>
+          <small>PDF ou Word, 5 Mo maximum</small>
+          <input type="file" id="cv" name="cv" aria-label="CV (PDF ou Word, 5 Mo maximum)" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+        </div>
+      </fieldset>
+
+      <label class="check"><input type="checkbox" name="rgpd" value="1" required> <span>J'accepte que mes données et mon CV soient traités par Lumax Consulting pour l'évaluation de ma candidature et, si elle est retenue, le référencement dans son vivier freelance. Conservation 3 ans maximum. <a href="/confidentialite.html">Politique de confidentialité</a>.</span></label>
+      <div class="form-status ok" role="status" tabindex="-1"></div>
+      <div class="form-status err" role="alert" tabindex="-1"></div>
+      <div><button type="submit" class="btn btn-violet">Envoyer ma candidature</button></div>
+    </form>
   </div>
 </section>
 
-<!-- ══════════ FOOTER ══════════ -->
-<footer>
-  <div class="container">
+</main>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="logo"><span class="dot"></span>Lumax Consulting</div>
+        <a href="/" class="logo" aria-label="Lumax Consulting, accueil">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6" fill="url(#lg)"/><path d="M7 7v10h10" stroke="#fff" stroke-width="2" stroke-linecap="square"/></svg>
+          Lumax <small>Consulting</small>
+        </a>
         <p>Conseil en infrastructures IT, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance. Fontenay-sous-Bois, France.</p>
       </div>
-      <div class="footer-col">
-        <h5>Expertises</h5>
+      <div>
+        <h2>Expertises</h2>
         <ul>
           <li><a href="/#services">Conseil IT</a></li>
           <li><a href="/#services">Management de transition</a></li>
-          <li><a href="/#services">Formations Dirigeants &amp; IA</a></li>
-          <li><a href="/freelances.html">Sourcing Freelance IT</a></li>
+          <li><a href="/#services">Formations dirigeants &amp; IA</a></li>
+          <li><a href="/freelances.html">Sourcing freelance IT</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h5>Entreprise</h5>
+      <div>
+        <h2>Entreprise</h2>
         <ul>
-          <li><a href="/#about">À propos</a></li>
+          <li><a href="/#a-propos">À propos</a></li>
           <li><a href="/#approche">Approche</a></li>
-          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/references.html">Références</a></li>
           <li><a href="/freelances.html">Rejoindre le vivier</a></li>
+          <li><a href="/#contact">Contact</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h5>Légal</h5>
+      <div>
+        <h2>Légal</h2>
         <ul>
-          <li><a href="/#" onclick="window.location.href='/#';setTimeout(function(){alert('Ouvrir la page d\\'accueil pour accéder aux mentions légales');},100);return false;">Mentions légales</a></li>
-          <li><a href="/#" onclick="window.location.href='/#';setTimeout(function(){alert('Ouvrir la page d\\'accueil pour accéder à la politique de confidentialité');},100);return false;">Confidentialité</a></li>
+          <li><a href="/mentions-legales.html">Mentions légales</a></li>
+          <li><a href="/confidentialite.html">Confidentialité</a></li>
+          <li><a href="https://www.linkedin.com/company/lumax-consulting/" target="_blank" rel="noopener">LinkedIn</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <div>© 2026 Lumax Consulting. Tous droits réservés.</div>
-      <div style="display:flex;align-items:center;gap:2rem;flex-wrap:wrap;">
-        <a href="https://www.linkedin.com/company/lumax-consulting/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:0.5rem;color:var(--text-muted);">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11.01-4.12 2.06 2.06 0 01-.01 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/></svg>
-          LinkedIn
-        </a>
-        <div>SIREN 930 883 657 · RCS Créteil</div>
-      </div>
+      <span>© 2026 Lumax Consulting. Tous droits réservés.</span>
+      <span>SIREN 930 883 657 · RCS Créteil</span>
     </div>
   </div>
 </footer>
 
-<script>
-  // Reveal on scroll
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-  // Nav scroll effect
-  const nav = document.querySelector('nav.top');
-  window.addEventListener('scroll', () => {
-    nav.style.boxShadow = window.scrollY > 50 ? '0 4px 30px rgba(0,0,0,0.3)' : 'none';
-  });
-
-  // Fermeture menu mobile au clic sur un lien
-  const navList = document.getElementById('navList');
-  navList.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => navList.classList.remove('open'));
-  });
-  document.addEventListener('click', (e) => {
-    const burger = document.querySelector('.burger');
-    if (navList.classList.contains('open') && !navList.contains(e.target) && !burger.contains(e.target)) {
-      navList.classList.remove('open');
-    }
-  });
-
-  // CV upload - afficher le nom du fichier sélectionné
-  const cvInput = document.getElementById('cv');
-  const cvZone = document.getElementById('cvDropZone');
-  const cvLabel = document.getElementById('cvLabel');
-  const cvHint = document.getElementById('cvHint');
-
-  cvInput.addEventListener('change', (e) => {
-    if (e.target.files.length > 0) {
-      const file = e.target.files[0];
-      const sizeMb = (file.size / (1024 * 1024)).toFixed(2);
-
-      if (file.size > 5 * 1024 * 1024) {
-        alert('Le fichier dépasse 5 Mo. Merci de sélectionner un fichier plus léger.');
-        e.target.value = '';
-        return;
-      }
-
-      cvLabel.textContent = '✓ ' + file.name;
-      cvHint.textContent = sizeMb + ' Mo · Cliquez pour changer';
-      cvZone.classList.add('has-file');
-    } else {
-      cvLabel.textContent = 'Déposez votre CV ici';
-      cvHint.textContent = 'PDF, Word — 5 Mo maximum';
-      cvZone.classList.remove('has-file');
-    }
-  });
-
-  // Soumission formulaire candidature (AJAX multipart)
-  async function submitApplication(e) {
-    e.preventDefault();
-    const form = e.target;
-    const btn = document.getElementById('appSubmitBtn');
-    const successBox = document.getElementById('appSuccess');
-    const errorBox = document.getElementById('appError');
-    const errorText = document.getElementById('appErrorText');
-
-    successBox.classList.remove('active');
-    errorBox.classList.remove('active');
-
-    const originalBtnHtml = btn.innerHTML;
-    btn.disabled = true;
-    btn.style.opacity = '0.6';
-    btn.style.cursor = 'wait';
-    btn.innerHTML = 'Envoi en cours...';
-
-    try {
-      const formData = new FormData(form);
-      const response = await fetch('candidature.php', {
-        method: 'POST',
-        body: formData
-      });
-      const data = await response.json();
-
-      if (data.success) {
-        successBox.classList.add('active');
-        form.reset();
-        cvLabel.textContent = 'Déposez votre CV ici';
-        cvHint.textContent = 'PDF, Word — 5 Mo maximum';
-        cvZone.classList.remove('has-file');
-        window.scrollTo({ top: successBox.offsetTop - 100, behavior: 'smooth' });
-        setTimeout(() => successBox.classList.remove('active'), 15000);
-      } else {
-        errorText.textContent = data.message || 'Une erreur est survenue. Merci de réessayer.';
-        errorBox.classList.add('active');
-        setTimeout(() => errorBox.classList.remove('active'), 10000);
-      }
-    } catch (err) {
-      errorText.textContent = "Impossible d'envoyer. Vérifiez votre connexion ou contactez-nous par email.";
-      errorBox.classList.add('active');
-      setTimeout(() => errorBox.classList.remove('active'), 10000);
-    } finally {
-      btn.disabled = false;
-      btn.style.opacity = '';
-      btn.style.cursor = '';
-      btn.innerHTML = originalBtnHtml;
-    }
-    return false;
-  }
-</script>
-
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
