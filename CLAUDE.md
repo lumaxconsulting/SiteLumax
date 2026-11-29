@@ -8,3 +8,4 @@
 - Mettre à jour `public/sitemap.xml` quand une page est ajoutée ou retirée.
 - Prévisualisation : `php -S localhost:8000 -t public` (ou configuration « site » de `.claude/launch.json`, serveur Python sans PHP).
 - Refonte v2 : direction B « Cockpit » retenue (maquette `design/maquettes-v2/v2-B-cockpit.html`), déclinée sur la branche `v2`. Ne pas réutiliser les chiffres inventés de la maquette (missions actives, taille du vivier) : s'en tenir aux chiffres déjà publiés.
+- Cache : le `.htaccess` garde CSS et JS 7 jours. À chaque modification de `site.css` ou `site.js`, incrémenter le paramètre `?v=` dans toutes les pages.
