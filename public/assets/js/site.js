@@ -22,6 +22,36 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   }
 
+  /* Rubrique en cours dans le menu (accueil : selon la section visible) */
+  if (links && (location.pathname === '/' || location.pathname === '/index.html')) {
+    var map = [];
+    links.querySelectorAll('a').forEach(function (a) {
+      var href = a.getAttribute('href'), id = null;
+      if (href.indexOf('/#') === 0) id = href.slice(2);
+      else if (href === '/insights/') id = 'insights';
+      else if (href === '/realisations.html') id = 'realisations';
+      var sec = id && document.getElementById(id);
+      if (sec) map.push({ a: a, sec: sec });
+    });
+    var spy = function () {
+      var y = window.scrollY + window.innerHeight * 0.35, cur = null;
+      map.forEach(function (m) {
+        var top = m.sec.getBoundingClientRect().top + window.scrollY;
+        if (top <= y && top + m.sec.offsetHeight > y) cur = m;
+      });
+      map.forEach(function (m) {
+        if (m === cur) m.a.setAttribute('aria-current', 'location');
+        else m.a.removeAttribute('aria-current');
+      });
+    };
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(function () { spy(); ticking = false; }); }
+    }, { passive: true });
+    window.addEventListener('resize', spy);
+    spy();
+  }
+
   /* Apparition au scroll */
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {

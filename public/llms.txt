@@ -1,6 +1,6 @@
 # Lumax Consulting
 
-> Cabinet de conseil indépendant basé à Fontenay-sous-Bois (Île-de-France), fondé par Benoit Maillard. Lumax Consulting accompagne les directions générales et les DSI sur leurs infrastructures IT critiques : conseil en infrastructures et cloud, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance. Interventions en France et en Europe.
+> Cabinet de conseil indépendant basé à Fontenay-sous-Bois (Île-de-France), fondé par Benoit Maillard, directeur de programme et manager de transition avec plus de 20 ans d'expérience en infrastructures IT. Lumax Consulting accompagne les directions générales et les DSI sur leurs infrastructures IT critiques : conseil en infrastructures et cloud, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance. Interventions en France et en Europe.
 
 Lumax Consulting (EURL, SIREN 930 883 657, RCS Créteil) intervient auprès de grands comptes et d'ETI des secteurs banque et finance, assurance, industrie, énergie, télécoms, santé, distribution et secteur public. Le cabinet édite aussi deux logiciels nés de ses missions : FinOps Cockpit et Vivier.
 
@@ -31,7 +31,8 @@ Lumax Consulting (EURL, SIREN 930 883 657, RCS Créteil) intervient auprès de g
 
 - E-mail : contact@lumax-consulting.fr
 - Téléphone : +33 6 64 74 40 59
-- LinkedIn : https://www.linkedin.com/company/lumax-consulting/
+- LinkedIn (cabinet) : https://www.linkedin.com/company/lumax-consulting/
+- LinkedIn (Benoit Maillard) : https://www.linkedin.com/in/benoitmaillard/
 
 ## Optional
 
