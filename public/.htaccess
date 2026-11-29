@@ -4,6 +4,7 @@
 Options -Indexes
 ErrorDocument 404 /404.html
 AddDefaultCharset UTF-8
+AddType font/woff2 .woff2
 
 # ─── HTTPS et domaine canonique (sans www) ───
 # SERVER_PORT plutôt que %{HTTPS}, méthode recommandée chez OVH.
@@ -41,6 +42,7 @@ AddDefaultCharset UTF-8
   ExpiresByType image/x-icon "access plus 30 days"
   ExpiresByType image/vnd.microsoft.icon "access plus 30 days"
   ExpiresByType application/manifest+json "access plus 7 days"
+  ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
 
 # ─── Compression ───

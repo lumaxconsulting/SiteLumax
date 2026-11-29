@@ -1,0 +1,9 @@
+Polices hébergées localement (aucun appel à Google Fonts).
+
+- Space Grotesk : Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+- JetBrains Mono : Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+Les deux polices sont distribuées sous licence SIL Open Font License, version 1.1 :
+https://openfontlicense.org/open-font-license-official-text/
+
+Fichiers : sous-ensembles « latin » et « latin-ext » au format WOFF2, version variable.

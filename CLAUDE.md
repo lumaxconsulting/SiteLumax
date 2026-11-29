@@ -14,3 +14,4 @@
 - SEO/GEO : chaque page porte un bloc JSON-LD `@graph` (organisation, Benoit Maillard, site, plus le type propre à la page) et l'image de partage `/assets/img/og-lumax.png`.
 - `public/googleb01d8e7fcd13bc5a.html` : fichier de validation Google Search Console. Ne jamais le supprimer ni le modifier.
 - Balise `msvalidate.01` dans `public/index.html` : validation Bing Webmaster Tools. Ne jamais la supprimer.
+- Aucune ressource externe : polices hébergées dans `public/assets/fonts/` (Space Grotesk, JetBrains Mono, WOFF2 latin + latin-ext, licence OFL) et déclarées en `@font-face` en tête de `site.css`. Ne pas réintroduire Google Fonts ni d'autre CDN.
