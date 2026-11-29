@@ -1,0 +1,48 @@
+# Lumax Consulting — configuration Apache (hébergement mutualisé OVH)
+# Déployé avec le reste de public/ : toute modification ici part en production.
+
+Options -Indexes
+ErrorDocument 404 /404.html
+
+# ─── HTTPS et domaine canonique (sans www) ───
+# SERVER_PORT plutôt que %{HTTPS}, méthode recommandée chez OVH.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{SERVER_PORT} ^80$ [OR]
+  RewriteCond %{HTTP_HOST} ^www\.lumax-consulting\.fr$ [NC]
+  RewriteRule ^(.*)$ https://lumax-consulting.fr/$1 [R=301,L]
+</IfModule>
+
+# ─── Fichiers qui ne doivent pas être servis ───
+<FilesMatch "^(\.ftp-deploy-sync-state\.json|.*\.(md|log|bak|sh|ini))$">
+  Require all denied
+</FilesMatch>
+
+# ─── En-têtes de sécurité ───
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+</IfModule>
+
+# ─── Cache navigateur ───
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType text/javascript "access plus 7 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/x-icon "access plus 30 days"
+  ExpiresByType image/vnd.microsoft.icon "access plus 30 days"
+  ExpiresByType application/manifest+json "access plus 7 days"
+</IfModule>
+
+# ─── Compression ───
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript text/javascript application/json application/xml image/svg+xml application/manifest+json
+</IfModule>
