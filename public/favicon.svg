@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Fond bleu nuit arrondi -->
+  <rect width="512" height="512" rx="80" ry="80" fill="#0B1220"/>
+  <!-- L italique serif aux couleurs ivoire de la charte -->
+  <text x="256" y="380"
+        font-family="'Fraunces', 'Georgia', 'Times New Roman', serif"
+        font-size="380"
+        font-weight="700"
+        font-style="italic"
+        fill="#F5F1EA"
+        text-anchor="middle">L</text>
+  <!-- Point cuivre signature de la charte -->
+  <circle cx="340" cy="345" r="20" fill="#C08457"/>
+</svg>

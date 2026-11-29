@@ -1,0 +1,28 @@
+# Archive locale des conversations Claude Chat (données privées, jamais publiées)
+claude-chat/
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+error_log
+
+# Secrets / configuration locale
+.env
+.env.*
+config.local.php
+.user.ini.local
+
+# Archives et temporaires
+*.zip
+*.tar.gz
+*.bak
+*.tmp
+node_modules/
+.ftp-deploy-sync-state.json

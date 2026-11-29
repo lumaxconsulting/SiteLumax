@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Références &amp; cas clients — Lumax Consulting</title>
+<meta name="description" content="Cas clients anonymisés et retours d'expérience : conseil en infrastructures IT, management de transition, acculturation IA et sourcing freelance pour grands comptes." />
+
+<!-- ═══════════ FAVICONS ═══════════ -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0B1220" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink: #0B1220;
+    --ink-2: #111A2E;
+    --ink-3: #1A2540;
+    --paper: #F5F1EA;
+    --paper-2: #ECE5D8;
+    --sand: #D9CFBB;
+    --copper: #C08457;
+    --copper-bright: #E6A06B;
+    --accent: #6BA3C5;
+    --line: rgba(245, 241, 234, 0.12);
+    --line-strong: rgba(245, 241, 234, 0.25);
+    --text-muted: rgba(245, 241, 234, 0.65);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+  }
+  .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  a { color: inherit; text-decoration: none; }
+
+  /* ─────────── NAVIGATION ─────────── */
+  nav.top {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+    background: rgba(11, 18, 32, 0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav.top .logo {
+    font-family: 'Fraunces', serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  nav.top .logo .dot {
+    width: 10px; height: 10px;
+    background: var(--copper);
+    border-radius: 50%;
+    box-shadow: 0 0 20px var(--copper-bright);
+  }
+  nav.top ul {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+  }
+  nav.top ul a {
+    font-size: 0.9rem;
+    font-weight: 500;
+    position: relative;
+    padding: 0.3rem 0;
+    transition: color 0.3s;
+  }
+  nav.top ul a::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 0; height: 1px;
+    background: var(--copper);
+    transition: width 0.4s ease;
+  }
+  nav.top ul a:hover::after,
+  nav.top ul a.active::after { width: 100%; }
+  nav.top ul a.active { color: var(--copper-bright); }
+  nav.top .cta {
+    padding: 0.7rem 1.4rem;
+    border: 1px solid var(--copper);
+    color: var(--copper-bright);
+    border-radius: 2px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.3s;
+  }
+  nav.top .cta:hover {
+    background: var(--copper);
+    color: var(--ink);
+  }
+  .burger { display: none; cursor: pointer; width: 28px; flex-direction: column; gap: 5px; }
+  .burger span { display: block; height: 2px; background: var(--paper); transition: 0.3s; }
+
+  /* ─────────── HERO ─────────── */
+  .hero {
+    min-height: 70vh;
+    padding: 10rem 3rem 5rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 25% 35%, rgba(192, 132, 87, 0.18) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 70%, rgba(107, 163, 197, 0.12) 0%, transparent 50%);
+    z-index: 0;
+  }
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 80px 80px;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+    opacity: 0.4;
+    z-index: 0;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 50px;
+    margin-bottom: 2.5rem;
+    animation: fadeUp 0.8s ease;
+  }
+  .hero-tag .pulse {
+    width: 8px; height: 8px;
+    background: var(--copper);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.3); }
+  }
+  .hero h1 {
+    font-size: clamp(2.8rem, 6.5vw, 5.5rem);
+    margin-bottom: 2rem;
+    max-width: 1100px;
+    animation: fadeUp 1s ease 0.1s backwards;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--copper-bright);
+    font-weight: 300;
+  }
+  .hero-desc {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    max-width: 720px;
+    margin-bottom: 2.5rem;
+    animation: fadeUp 1s ease 0.3s backwards;
+  }
+  .hero-confidentiality {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.9rem 1.4rem;
+    background: rgba(192, 132, 87, 0.08);
+    border-left: 2px solid var(--copper);
+    border-radius: 2px;
+    font-size: 0.9rem;
+    color: var(--paper);
+    max-width: 720px;
+    animation: fadeUp 1s ease 0.5s backwards;
+  }
+  .hero-confidentiality .icon {
+    color: var(--copper-bright);
+    flex-shrink: 0;
+    font-style: italic;
+    font-family: 'Fraunces', serif;
+    font-size: 1.2rem;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ─────────── Sections génériques ─────────── */
+  section { padding: 7rem 3rem; position: relative; }
+  .container { max-width: 1400px; margin: 0 auto; }
+  .section-head {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    margin-bottom: 5rem;
+    align-items: end;
+  }
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--copper-bright);
+    margin-bottom: 1rem;
+  }
+  .section-label::before {
+    content: '';
+    width: 30px; height: 1px;
+    background: var(--copper);
+  }
+  .section-title {
+    font-size: clamp(2.2rem, 4.5vw, 4rem);
+  }
+  .section-title em {
+    font-style: italic;
+    color: var(--copper-bright);
+    font-weight: 300;
+  }
+  .section-intro {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    max-width: 560px;
+  }
+
+  /* ─────────── CAS CLIENTS ─────────── */
+  .cases {
+    background: var(--ink-2);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .cases-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  .case-card {
+    padding: 2.5rem;
+    border: 1px solid var(--line);
+    background: var(--ink);
+    transition: all 0.4s;
+    position: relative;
+    overflow: hidden;
+  }
+  .case-card:hover {
+    border-color: var(--copper);
+    transform: translateY(-6px);
+  }
+  .case-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 0; height: 2px;
+    background: var(--copper);
+    transition: width 0.6s ease;
+  }
+  .case-card:hover::before { width: 100%; }
+
+  .case-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 1.8rem;
+    gap: 1.5rem;
+  }
+  .case-sector {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    background: rgba(192, 132, 87, 0.12);
+    color: var(--copper-bright);
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .case-year {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--copper);
+    font-size: 1.1rem;
+  }
+  .case-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+  .case-context {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+  }
+  .case-mission {
+    font-size: 0.8rem;
+    color: var(--copper-bright);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+  }
+  .case-bullets {
+    list-style: none;
+    margin-bottom: 1.8rem;
+  }
+  .case-bullets li {
+    padding-left: 1.5rem;
+    position: relative;
+    margin-bottom: 0.5rem;
+    font-size: 0.92rem;
+    color: var(--paper);
+  }
+  .case-bullets li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--copper);
+    font-weight: bold;
+  }
+  .case-results {
+    display: flex;
+    gap: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    flex-wrap: wrap;
+  }
+  .case-kpi {
+    flex: 1;
+    min-width: 100px;
+  }
+  .case-kpi-value {
+    font-family: 'Fraunces', serif;
+    font-size: 2rem;
+    color: var(--copper-bright);
+    font-style: italic;
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+  .case-kpi-label {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  /* ─────────── CHIFFRES AGRÉGÉS ─────────── */
+  .stats {
+    padding: 5rem 3rem;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 1px solid var(--line);
+  }
+  .stat {
+    padding: 3rem 2rem;
+    text-align: center;
+    border-right: 1px solid var(--line);
+    transition: background 0.3s;
+  }
+  .stat:last-child { border-right: none; }
+  .stat:hover { background: rgba(192, 132, 87, 0.04); }
+  .stat-value {
+    font-family: 'Fraunces', serif;
+    font-size: 3.5rem;
+    color: var(--copper-bright);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    font-weight: 300;
+  }
+  .stat-value em {
+    font-style: italic;
+  }
+  .stat-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  /* ─────────── TÉMOIGNAGES (placeholders) ─────────── */
+  .testimonials {
+    background: var(--ink-2);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .testimonials-notice {
+    padding: 2rem 2.5rem;
+    background: rgba(192, 132, 87, 0.06);
+    border: 1px solid rgba(192, 132, 87, 0.3);
+    border-left: 3px solid var(--copper);
+    border-radius: 2px;
+    margin-bottom: 4rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: start;
+  }
+  .testimonials-notice .icon-large {
+    font-family: 'Fraunces', serif;
+    font-size: 3rem;
+    color: var(--copper);
+    line-height: 1;
+    font-style: italic;
+  }
+  .testimonials-notice-content h4 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--copper-bright);
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+  }
+  .testimonials-notice-content p {
+    font-size: 0.95rem;
+    color: var(--paper);
+    line-height: 1.6;
+  }
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  .testimonial-card {
+    padding: 2.5rem 2rem;
+    background: var(--ink);
+    border: 1px dashed var(--line-strong);
+    position: relative;
+    transition: all 0.4s;
+    opacity: 0.85;
+  }
+  .testimonial-card:hover {
+    opacity: 1;
+    border-style: solid;
+    border-color: var(--copper);
+  }
+  .testimonial-quote {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: var(--paper);
+    margin-bottom: 2rem;
+    position: relative;
+    padding-top: 1rem;
+  }
+  .testimonial-quote::before {
+    content: '«';
+    position: absolute;
+    top: -1rem;
+    left: -0.5rem;
+    font-size: 3.5rem;
+    color: var(--copper);
+    opacity: 0.4;
+    font-style: italic;
+  }
+  .testimonial-author {
+    border-top: 1px solid var(--line);
+    padding-top: 1.2rem;
+  }
+  .testimonial-author-role {
+    font-size: 0.78rem;
+    color: var(--copper-bright);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+  }
+  .testimonial-author-context {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+  .testimonial-placeholder-tag {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 0.65rem;
+    padding: 0.2rem 0.6rem;
+    background: rgba(245, 241, 234, 0.08);
+    color: var(--text-muted);
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  /* ─────────── CTA TÉMOIGNAGE ─────────── */
+  .cta-section {
+    padding: 6rem 3rem;
+    text-align: center;
+  }
+  .cta-box {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4rem 3rem;
+    border: 1px solid var(--line-strong);
+    background: var(--ink-2);
+    position: relative;
+  }
+  .cta-box::before, .cta-box::after {
+    content: '';
+    position: absolute;
+    width: 40px; height: 40px;
+  }
+  .cta-box::before {
+    top: -1px; left: -1px;
+    border-top: 2px solid var(--copper);
+    border-left: 2px solid var(--copper);
+  }
+  .cta-box::after {
+    bottom: -1px; right: -1px;
+    border-bottom: 2px solid var(--copper);
+    border-right: 2px solid var(--copper);
+  }
+  .cta-box .label {
+    color: var(--copper-bright);
+    margin-bottom: 1.5rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-weight: 600;
+  }
+  .cta-box h2 {
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    margin-bottom: 1.5rem;
+  }
+  .cta-box h2 em {
+    font-style: italic;
+    color: var(--copper-bright);
+    font-weight: 300;
+  }
+  .cta-box p {
+    color: var(--text-muted);
+    margin-bottom: 2.5rem;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.05rem;
+  }
+  .btn {
+    padding: 1.1rem 2.2rem;
+    border-radius: 2px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.4s cubic-bezier(.2,.8,.2,1);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+  }
+  .btn-primary {
+    background: var(--copper);
+    color: var(--ink);
+  }
+  .btn-primary:hover {
+    background: var(--copper-bright);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(192, 132, 87, 0.3);
+  }
+  .btn .arrow { transition: transform 0.3s; }
+  .btn:hover .arrow { transform: translateX(4px); }
+
+  /* ─────────── FOOTER ─────────── */
+  footer {
+    background: var(--ink-2);
+    border-top: 1px solid var(--line);
+    padding: 5rem 3rem 2rem;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+  }
+  .footer-brand .logo {
+    font-family: 'Fraunces', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .footer-brand .logo .dot {
+    width: 12px; height: 12px;
+    background: var(--copper);
+    border-radius: 50%;
+  }
+  .footer-brand p {
+    color: var(--text-muted);
+    max-width: 320px;
+    font-size: 0.95rem;
+  }
+  .footer-col h5 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--copper-bright);
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 0.7rem; }
+  .footer-col a {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    transition: color 0.3s;
+  }
+  .footer-col a:hover { color: var(--copper-bright); }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 2rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  /* ─────────── RESPONSIVE ─────────── */
+  @media (max-width: 1024px) {
+    .section-head { grid-template-columns: 1fr; gap: 1.5rem; }
+    .cases-grid { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .stat { border-right: none; border-bottom: 1px solid var(--line); }
+    .stat:nth-child(2) { border-right: none; }
+    .stat:nth-child(odd) { border-right: 1px solid var(--line); }
+    .testimonials-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    nav.top { padding: 1rem 1.5rem; }
+    nav.top ul { display: none; position: fixed; top: 70px; left: 0; right: 0; flex-direction: column; background: var(--ink-2); padding: 2rem; border-bottom: 1px solid var(--line); }
+    nav.top ul.open { display: flex; }
+    nav.top .cta { display: none; }
+    .burger { display: flex; }
+    section { padding: 4rem 1.5rem; }
+    .hero { padding: 8rem 1.5rem 4rem; }
+    .case-header { flex-direction: column; gap: 0.8rem; align-items: flex-start; }
+    .case-results { gap: 1rem; }
+    .stats-grid { grid-template-columns: 1fr; }
+    .stat { border-right: none; border-bottom: 1px solid var(--line); }
+    .stat:nth-child(odd) { border-right: none; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .testimonials-notice { flex-direction: column; gap: 0.8rem; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .cta-box { padding: 2.5rem 1.5rem; }
+    footer { padding: 3rem 1.5rem 2rem; }
+  }
+
+  /* Reveal on scroll */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════ NAV ══════════ -->
+<nav class="top">
+  <a href="/" class="logo"><span class="dot"></span>Lumax <em style="font-style:italic;font-weight:300">Consulting</em></a>
+  <ul id="navList">
+    <li><a href="/#about">À propos</a></li>
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/references.html" class="active">Références</a></li>
+    <li><a href="/#approche">Approche</a></li>
+    <li><a href="/freelances.html">Freelances</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <a href="/#contact" class="cta">Nous contacter →</a>
+  <div class="burger" onclick="document.getElementById('navList').classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="pulse"></span>
+      <span class="mono">Références · Cas clients</span>
+    </div>
+    <h1>
+      Nos interventions,<br>
+      <em>en toute transparence.</em>
+    </h1>
+    <p class="hero-desc">
+      Une sélection de missions menées pour des directions générales et DSI de grands comptes français. Identités préservées par accord de confidentialité, contextes et résultats partagés librement.
+    </p>
+    <div class="hero-confidentiality">
+      <span class="icon">«</span>
+      <span>La confidentialité est la condition de la confiance. Nous ne nommons jamais nos clients sans leur accord écrit explicite.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CAS CLIENTS ══════════ -->
+<section class="cases">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="section-label mono">Cas clients</span>
+        <h2 class="section-title">Missions <em>récentes</em>.</h2>
+      </div>
+      <p class="section-intro">
+        Dix retours d'expérience anonymisés couvrant nos quatre domaines d'expertise. Tous les chiffres communiqués sont des résultats réels mesurés ou validés conjointement avec le client.
+      </p>
+    </div>
+
+    <div class="cases-grid">
+
+      <!-- CAS 1 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Banque · CAC 40</span>
+          <span class="case-year">2025</span>
+        </div>
+        <h3>Refonte du schéma directeur infrastructure</h3>
+        <p class="case-context">
+          Direction Infrastructures d'un groupe bancaire international confrontée à une dette technique massive et à des coûts d'exploitation datacenter en hausse constante depuis 5 ans.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Audit complet de l'existant (3 datacenters, ~2 000 serveurs)</li>
+          <li>Définition d'une trajectoire cloud hybride sur 36 mois</li>
+          <li>Plan de retrait progressif du matériel obsolète</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">−30%</div>
+            <div class="case-kpi-label">Coûts d'exploitation</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">18 mois</div>
+            <div class="case-kpi-label">Durée mission</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">€12M</div>
+            <div class="case-kpi-label">Économies annuelles</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAS 2 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Assurance · Groupe mutualiste</span>
+          <span class="case-year">2025</span>
+        </div>
+        <h3>Acculturation IA du COMEX et CODIR élargi</h3>
+        <p class="case-context">
+          Suite à un Project IA mal cadré et abandonné après 6 mois, la direction générale a souhaité reprendre la main sur le sujet en se formant en profondeur avant tout nouvel investissement.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Masterclass dirigeants : 4 sessions de 3 heures</li>
+          <li>Atelier stratégique : cadrage d'une feuille de route IA</li>
+          <li>Coaching individuel des membres du COMEX</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">22</div>
+            <div class="case-kpi-label">Dirigeants formés</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">4 mois</div>
+            <div class="case-kpi-label">Durée du programme</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">3</div>
+            <div class="case-kpi-label">Cas d'usage cadrés</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAS 3 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Industrie · ETI 800 M€</span>
+          <span class="case-year">2024</span>
+        </div>
+        <h3>Management de transition — DSI Groupe</h3>
+        <p class="case-context">
+          Départ brutal du DSI Groupe en plein chantier de migration ERP. Direction Générale recherchant un profil senior immédiatement disponible pour sécuriser le projet et préparer la passation.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Reprise du pilotage de la migration ERP en cours</li>
+          <li>Stabilisation de l'équipe DSI (40 personnes)</li>
+          <li>Recrutement et passation au DSI permanent</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">9 mois</div>
+            <div class="case-kpi-label">Mission</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">100%</div>
+            <div class="case-kpi-label">Jalons tenus</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">0</div>
+            <div class="case-kpi-label">Démission équipe</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAS 4 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Énergie · Acteur européen</span>
+          <span class="case-year">2024</span>
+        </div>
+        <h3>Sourcing freelance — Programme de cybersécurité</h3>
+        <p class="case-context">
+          Programme de mise en conformité NIS2 exigeant le renforcement temporaire de l'équipe sécurité avec 5 profils experts difficilement trouvables sur le marché classique.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Identification de 5 profils experts (RSSI, SOC, IAM)</li>
+          <li>Qualification technique et entretiens croisés</li>
+          <li>Suivi de mission sur 12 mois</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">3 sem</div>
+            <div class="case-kpi-label">Délai de sourcing</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">5/5</div>
+            <div class="case-kpi-label">Profils placés</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">100%</div>
+            <div class="case-kpi-label">Renouvellement</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAS 5 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Distribution · Groupe coté</span>
+          <span class="case-year">2024</span>
+        </div>
+        <h3>Audit cloud et plan de remédiation FinOps</h3>
+        <p class="case-context">
+          Dérive budgétaire sur la facture cloud (AWS) constatée par la direction financière : +85% en 18 mois sans justification métier identifiée.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Audit complet de l'usage AWS (12 comptes, 500+ services)</li>
+          <li>Identification des optimisations rapides et long terme</li>
+          <li>Mise en place d'une gouvernance FinOps</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">−42%</div>
+            <div class="case-kpi-label">Facture mensuelle</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">6 sem</div>
+            <div class="case-kpi-label">Durée audit</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">€3.2M</div>
+            <div class="case-kpi-label">Économies an. 1</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAS 6 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Public · Établissement national</span>
+          <span class="case-year">2024</span>
+        </div>
+        <h3>Conseil en gouvernance des données</h3>
+        <p class="case-context">
+          Organisme public en réflexion sur l'usage de ses données dans des cas d'usage IA, avec contraintes RGPD et de souveraineté particulièrement strictes.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Cartographie des cas d'usage IA priorisés</li>
+          <li>Définition des règles de gouvernance données</li>
+          <li>Accompagnement choix de plateforme souveraine</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">8</div>
+            <div class="case-kpi-label">Cas d'usage cadrés</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">5 mois</div>
+            <div class="case-kpi-label">Mission</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">100%</div>
+            <div class="case-kpi-label">RGPD compatible</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAS 7 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Télécom · Opérateur national</span>
+          <span class="case-year">2023</span>
+        </div>
+        <h3>Schéma directeur datacenter et hybridation cloud</h3>
+        <p class="case-context">
+          Opérateur télécom souhaitant rationaliser son parc datacenter (4 sites) et amorcer une trajectoire cloud sans compromettre la résilience de ses services critiques.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Étude d'opportunité 3 scénarios de consolidation</li>
+          <li>Définition du modèle d'hybridation cible</li>
+          <li>Business case et roadmap 3 ans</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">−50%</div>
+            <div class="case-kpi-label">Empreinte datacenter</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">4 mois</div>
+            <div class="case-kpi-label">Étude</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">2027</div>
+            <div class="case-kpi-label">Horizon cible</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAS 8 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Santé · Groupe hospitalier privé</span>
+          <span class="case-year">2023</span>
+        </div>
+        <h3>Audit infrastructure et plan de continuité</h3>
+        <p class="case-context">
+          Suite à un incident de production majeur ayant paralysé 3 cliniques pendant 48 heures, mission de diagnostic urgent et de mise en place d'un PCA renforcé.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Audit root cause de l'incident</li>
+          <li>Définition d'un PCA/PRA crédible</li>
+          <li>Accompagnement à la mise en œuvre 6 mois</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">4h</div>
+            <div class="case-kpi-label">RTO cible atteint</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">2</div>
+            <div class="case-kpi-label">Sites secourus</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">0</div>
+            <div class="case-kpi-label">Incident depuis</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAS 9 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Industrie · ETI familiale</span>
+          <span class="case-year">2023</span>
+        </div>
+        <h3>Première feuille de route IA pour COMEX</h3>
+        <p class="case-context">
+          ETI industrielle ressentant une pression concurrentielle sur l'IA mais sans culture interne du sujet et avec une DSI focalisée sur l'ERP historique.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Demi-journée d'acculturation pour COMEX (8 personnes)</li>
+          <li>Workshop d'identification des cas d'usage prioritaires</li>
+          <li>Construction d'une feuille de route 18 mois</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">12</div>
+            <div class="case-kpi-label">Cas explorés</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">3</div>
+            <div class="case-kpi-label">Pilotes lancés</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">8 sem</div>
+            <div class="case-kpi-label">Mission</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAS 10 -->
+      <div class="case-card reveal">
+        <div class="case-header">
+          <span class="case-sector">Services · Cabinet de conseil</span>
+          <span class="case-year">2023</span>
+        </div>
+        <h3>Sourcing freelance — Renfort équipe data</h3>
+        <p class="case-context">
+          Cabinet de conseil ayant remporté un appel d'offres important sur un sujet data engineering et devant constituer rapidement une équipe de 4 experts pour 9 mois.
+        </p>
+        <div class="case-mission">Notre mission</div>
+        <ul class="case-bullets">
+          <li>Sourcing 4 profils data engineering senior</li>
+          <li>Qualification technique et culturelle</li>
+          <li>Suivi mission jusqu'à livraison finale</li>
+        </ul>
+        <div class="case-results">
+          <div class="case-kpi">
+            <div class="case-kpi-value">2 sem</div>
+            <div class="case-kpi-label">Délai de sourcing</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">4/4</div>
+            <div class="case-kpi-label">Profils placés</div>
+          </div>
+          <div class="case-kpi">
+            <div class="case-kpi-value">9 mois</div>
+            <div class="case-kpi-label">Durée mission</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CHIFFRES AGRÉGÉS ══════════ -->
+<section class="stats">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom:3rem;">
+      <div>
+        <span class="section-label mono">Vue d'ensemble</span>
+        <h2 class="section-title">L'expertise <em>en chiffres</em>.</h2>
+      </div>
+      <p class="section-intro">
+        Données consolidées sur l'ensemble des missions Lumax Consulting.
+      </p>
+    </div>
+
+    <div class="stats-grid reveal">
+      <div class="stat">
+        <div class="stat-value">15<em>+</em></div>
+        <div class="stat-label">Années d'expertise</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">40<em>+</em></div>
+        <div class="stat-label">Missions menées</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">7</div>
+        <div class="stat-label">Secteurs couverts</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">100<em>%</em></div>
+        <div class="stat-label">Sur-mesure</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TÉMOIGNAGES (placeholders) ══════════ -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="section-label mono">Ils témoignent</span>
+        <h2 class="section-title">Verbatim <em>clients</em>.</h2>
+      </div>
+      <p class="section-intro">
+        Une section qui s'enrichira progressivement à mesure que nos clients souhaitent partager publiquement leur retour d'expérience.
+      </p>
+    </div>
+
+    <!-- Notice transparente -->
+    <div class="testimonials-notice reveal">
+      <span class="icon-large">i</span>
+      <div class="testimonials-notice-content">
+        <h4>Section en cours d'enrichissement</h4>
+        <p>
+          Par respect pour la confidentialité de nos clients, nous ne publions de témoignages qu'après accord écrit explicite. Les exemples ci-dessous illustrent le format que prendront les verbatim à mesure de leur publication. Ils ne sont pas attribués à des personnes ou organisations identifiables.
+        </p>
+      </div>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card reveal">
+        <span class="testimonial-placeholder-tag">Exemple de format</span>
+        <p class="testimonial-quote">
+          Leur capacité à parler simplement de sujets complexes a transformé notre rapport au numérique. Le COMEX en est ressorti aligné et confiant.
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-author-role">Direction Générale</div>
+          <div class="testimonial-author-context">Secteur Assurance</div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <span class="testimonial-placeholder-tag">Exemple de format</span>
+        <p class="testimonial-quote">
+          Un accompagnement qui ne se contente pas de produire des slides. Ils sont restés à nos côtés jusqu'à l'autonomisation complète des équipes.
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-author-role">DSI Groupe</div>
+          <div class="testimonial-author-context">Industrie · ETI</div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <span class="testimonial-placeholder-tag">Exemple de format</span>
+        <p class="testimonial-quote">
+          Le diagnostic livré était d'une précision rare. Chaque recommandation s'est traduite par une économie mesurable dès le trimestre suivant.
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-author-role">Direction Financière</div>
+          <div class="testimonial-author-context">Distribution · Groupe coté</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA TÉMOIGNAGE ══════════ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="label mono">Vous êtes client Lumax ?</div>
+      <h2>Partagez votre <em>retour</em>.</h2>
+      <p>
+        Si vous avez travaillé avec nous et que vous souhaitez partager publiquement votre expérience, écrivez-nous directement. Nous vous accompagnerons dans la rédaction et la validation de votre témoignage avant publication.
+      </p>
+      <a href="mailto:contact@lumax-consulting.fr?subject=Témoignage%20client%20Lumax" class="btn btn-primary">
+        Proposer un témoignage <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot"></span>Lumax Consulting</div>
+        <p>Conseil en infrastructures IT, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance. Fontenay-sous-Bois, France.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Expertises</h5>
+        <ul>
+          <li><a href="/#services">Conseil IT</a></li>
+          <li><a href="/#services">Management de transition</a></li>
+          <li><a href="/#services">Formations Dirigeants &amp; IA</a></li>
+          <li><a href="/freelances.html">Sourcing Freelance IT</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Entreprise</h5>
+        <ul>
+          <li><a href="/#about">À propos</a></li>
+          <li><a href="/#approche">Approche</a></li>
+          <li><a href="/references.html">Références</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Légal</h5>
+        <ul>
+          <li><a href="/">Mentions légales</a></li>
+          <li><a href="/">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Lumax Consulting. Tous droits réservés.</div>
+      <div style="display:flex;align-items:center;gap:2rem;flex-wrap:wrap;">
+        <a href="https://www.linkedin.com/company/lumax-consulting/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:0.5rem;color:var(--text-muted);">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11.01-4.12 2.06 2.06 0 01-.01 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/></svg>
+          LinkedIn
+        </a>
+        <div>SIREN 930 883 657 · RCS Créteil</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Reveal on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Nav scroll effect
+  const nav = document.querySelector('nav.top');
+  window.addEventListener('scroll', () => {
+    nav.style.boxShadow = window.scrollY > 50 ? '0 4px 30px rgba(0,0,0,0.3)' : 'none';
+  });
+
+  // Fermeture menu mobile au clic sur un lien
+  const navList = document.getElementById('navList');
+  navList.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => navList.classList.remove('open'));
+  });
+  document.addEventListener('click', (e) => {
+    const burger = document.querySelector('.burger');
+    if (navList.classList.contains('open') && !navList.contains(e.target) && !burger.contains(e.target)) {
+      navList.classList.remove('open');
+    }
+  });
+</script>
+
+</body>
+</html>

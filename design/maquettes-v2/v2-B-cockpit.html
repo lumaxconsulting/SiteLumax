@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumax Consulting — Direction B — Cockpit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --void: #07090F;
+    --surface-1: #0F1319;
+    --surface-2: #171C27;
+    --surface-3: #1F2534;
+    --line: rgba(255,255,255,0.08);
+    --line-strong: rgba(255,255,255,0.14);
+    --paper: #F4F6FB;
+    --muted: rgba(244,246,251,0.55);
+    --muted-2: rgba(244,246,251,0.75);
+    --violet: #8B5FFC;
+    --violet-soft: #A98AFF;
+    --cyan: #5BC0EB;
+    --cyan-soft: #86D5F4;
+    --signal: #44DD9A;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--void);
+    color: var(--paper);
+    font-family: 'Space Grotesk', -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; letter-spacing: 0.02em; }
+
+  /* ──────── Navigation ──────── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(20px);
+    background: rgba(7,9,15,0.75);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+  }
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--paper);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+  }
+  .nav-logo svg { width: 24px; height: 24px; }
+  .nav-links {
+    display: flex;
+    gap: 1.8rem;
+    list-style: none;
+    flex: 1;
+  }
+  .nav-links a {
+    color: var(--muted-2);
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    transition: background 0.15s, color 0.15s;
+  }
+  .nav-links a:hover { background: var(--surface-2); color: var(--paper); }
+  .nav-cta {
+    padding: 0.6rem 1.1rem;
+    background: linear-gradient(135deg, var(--violet) 0%, #6E3EEB 100%);
+    color: var(--paper);
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    box-shadow: 0 1px 0 rgba(255,255,255,0.08) inset, 0 8px 20px rgba(139,95,252,0.25);
+    transition: transform 0.15s;
+  }
+  .nav-cta:hover { transform: translateY(-1px); }
+
+  /* ──────── Hero ──────── */
+  .hero {
+    position: relative;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 6rem 2rem 7rem;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(139,95,252,0.18), transparent 70%);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -300px;
+    left: -100px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(91,192,235,0.12), transparent 70%);
+    pointer-events: none;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 5rem;
+    position: relative;
+    z-index: 1;
+    align-items: center;
+  }
+  .hero-left h1 {
+    font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+    font-weight: 500;
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    margin-bottom: 1.8rem;
+  }
+  .hero-left h1 span {
+    background: linear-gradient(90deg, var(--violet-soft) 0%, var(--cyan-soft) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero-left p {
+    color: var(--muted-2);
+    font-size: 1.1rem;
+    line-height: 1.55;
+    max-width: 38rem;
+    margin-bottom: 2.4rem;
+  }
+  .hero-actions { display: flex; gap: 0.8rem; align-items: center; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.85rem 1.4rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: all 0.15s;
+    font-family: inherit;
+  }
+  .btn-primary {
+    background: var(--paper);
+    color: var(--void);
+    box-shadow: 0 1px 0 rgba(255,255,255,0.5) inset;
+  }
+  .btn-primary:hover { background: #FFF; transform: translateY(-1px); }
+  .btn-ghost {
+    background: transparent;
+    color: var(--paper);
+    border-color: var(--line-strong);
+  }
+  .btn-ghost:hover { background: var(--surface-2); border-color: var(--muted); }
+
+  /* Hero right : visualisation live */
+  .hero-viz {
+    background: linear-gradient(180deg, var(--surface-1) 0%, var(--surface-2) 100%);
+    border: 1px solid var(--line-strong);
+    border-radius: 14px;
+    padding: 1.5rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow:
+      0 1px 0 rgba(255,255,255,0.05) inset,
+      0 20px 60px rgba(0,0,0,0.5);
+  }
+  .viz-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .viz-title { font-size: 0.85rem; color: var(--muted-2); font-weight: 500; }
+  .viz-status {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--signal);
+  }
+  .viz-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--signal);
+    box-shadow: 0 0 10px var(--signal);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+  .viz-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+  }
+  .viz-metric {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 0.9rem 1rem;
+  }
+  .viz-metric-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    color: var(--muted);
+    margin-bottom: 0.35rem;
+    text-transform: lowercase;
+  }
+  .viz-metric-value {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .viz-metric-delta { font-size: 0.72rem; margin-left: 0.4rem; }
+  .delta-up { color: var(--signal); }
+  .delta-down { color: var(--cyan-soft); }
+
+  .viz-chart {
+    height: 100px;
+    background: var(--surface-2);
+    border-radius: 9px;
+    border: 1px solid var(--line);
+    padding: 0.7rem;
+    position: relative;
+  }
+  .viz-bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 100%;
+  }
+  .viz-bar {
+    flex: 1;
+    background: linear-gradient(180deg, var(--violet) 0%, rgba(139,95,252,0.3) 100%);
+    border-radius: 2px;
+    min-height: 15%;
+  }
+  .viz-bar.hi { background: linear-gradient(180deg, var(--cyan) 0%, rgba(91,192,235,0.3) 100%); }
+
+  /* ──────── Services ──────── */
+  .services {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 6rem 2rem 4rem;
+  }
+  .services-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 3rem;
+    gap: 3rem;
+  }
+  .services-head h2 {
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    max-width: 24ch;
+  }
+  .services-head p {
+    color: var(--muted-2);
+    max-width: 32rem;
+    font-size: 0.98rem;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 1rem;
+  }
+  .svc {
+    background: var(--surface-1);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.8rem;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .svc:hover {
+    border-color: var(--line-strong);
+    background: var(--surface-2);
+  }
+  .svc h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.6rem;
+  }
+  .svc p {
+    color: var(--muted-2);
+    font-size: 0.93rem;
+    line-height: 1.55;
+    margin-bottom: 1.2rem;
+  }
+  .svc-tag {
+    display: inline-block;
+    padding: 0.3rem 0.7rem;
+    background: var(--surface-3);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--muted-2);
+    margin-right: 0.3rem;
+    margin-top: 0.3rem;
+  }
+
+  .svc-featured {
+    grid-row: 1 / span 2;
+    background:
+      radial-gradient(circle at 10% 10%, rgba(139,95,252,0.15), transparent 60%),
+      linear-gradient(180deg, var(--surface-2) 0%, var(--surface-1) 100%);
+    border-color: var(--line-strong);
+  }
+  .svc-featured h3 { font-size: 1.6rem; margin-bottom: 1rem; }
+  .svc-featured p { font-size: 1rem; }
+  .svc-featured .svc-badge {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--violet-soft);
+    background: rgba(139,95,252,0.12);
+    border: 1px solid rgba(139,95,252,0.3);
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    margin-bottom: 1.4rem;
+  }
+
+  .svc-wide {
+    grid-column: 2 / span 2;
+  }
+
+  /* ──────── CTA ──────── */
+  .cta {
+    max-width: 1320px;
+    margin: 4rem auto 0;
+    padding: 0 2rem;
+  }
+  .cta-box {
+    position: relative;
+    background:
+      radial-gradient(ellipse at top left, rgba(139,95,252,0.2) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(91,192,235,0.15) 0%, transparent 50%),
+      linear-gradient(135deg, var(--surface-1) 0%, var(--surface-2) 100%);
+    border: 1px solid var(--line-strong);
+    border-radius: 16px;
+    padding: 4rem 3.5rem;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .cta-box h2 {
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+  .cta-box p { color: var(--muted-2); max-width: 32rem; }
+  .cta-contacts { display: flex; flex-direction: column; gap: 0.8rem; }
+  .cta-contact {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.7rem 1rem;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: var(--paper);
+    text-decoration: none;
+    transition: background 0.15s;
+  }
+  .cta-contact:hover { background: var(--surface-3); }
+  .cta-contact .mono { color: var(--muted); }
+
+  /* ──────── Footer ──────── */
+  footer {
+    max-width: 1320px;
+    margin: 6rem auto 0;
+    padding: 2rem;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem;
+    color: var(--muted);
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  footer a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; }
+  footer a:hover { color: var(--paper); }
+
+  @media (max-width: 900px) {
+    .hero-grid, .services-head, .services-grid, .cta-box {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    .svc-featured, .svc-wide { grid-column: 1; grid-row: auto; }
+    .nav-links { display: none; }
+    .nav-inner { padding: 1rem 1.5rem; }
+    .hero { padding: 3rem 1.5rem 4rem; }
+    .services, .cta { padding-left: 1.5rem; padding-right: 1.5rem; }
+    .cta-box { padding: 2.5rem 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <svg viewBox="0 0 24 24" fill="none">
+        <rect width="24" height="24" rx="6" fill="url(#g)"/>
+        <path d="M7 7v10h10" stroke="#fff" stroke-width="2" stroke-linecap="square"/>
+        <defs><linearGradient id="g" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#8B5FFC"/><stop offset="1" stop-color="#5BC0EB"/></linearGradient></defs>
+      </svg>
+      Lumax
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#references">Références</a></li>
+      <li><a href="/freelances.html">Freelances</a></li>
+      <li><a href="#">Approche</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Prendre contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <h1>L'infrastructure IT de vos engagements <span>critiques</span>, pilotée avec sérieux.</h1>
+      <p>Conseil, transition management, acculturation IA pour COMEX et sourcing freelance. Pour les directions générales qui veulent garder la main sur leurs décisions techniques, sans sacrifier le rythme.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Démarrer une conversation</a>
+        <a href="#services" class="btn btn-ghost">Explorer les pratiques</a>
+      </div>
+    </div>
+
+    <div class="hero-viz" aria-hidden="true">
+      <div class="viz-head">
+        <div class="viz-title">Lumax · état opérationnel</div>
+        <div class="viz-status"><span class="viz-dot"></span>live</div>
+      </div>
+      <div class="viz-metrics">
+        <div class="viz-metric">
+          <div class="viz-metric-label">missions actives</div>
+          <div class="viz-metric-value">4<span class="viz-metric-delta delta-up">+1</span></div>
+        </div>
+        <div class="viz-metric">
+          <div class="viz-metric-label">freelances au vivier</div>
+          <div class="viz-metric-value">38<span class="viz-metric-delta delta-up">+6</span></div>
+        </div>
+        <div class="viz-metric">
+          <div class="viz-metric-label">années d'expertise</div>
+          <div class="viz-metric-value">20+</div>
+        </div>
+        <div class="viz-metric">
+          <div class="viz-metric-label">secteurs couverts</div>
+          <div class="viz-metric-value">7</div>
+        </div>
+      </div>
+      <div class="viz-chart">
+        <div class="viz-bars">
+          <div class="viz-bar" style="height:30%"></div>
+          <div class="viz-bar" style="height:45%"></div>
+          <div class="viz-bar" style="height:38%"></div>
+          <div class="viz-bar hi" style="height:62%"></div>
+          <div class="viz-bar" style="height:50%"></div>
+          <div class="viz-bar" style="height:70%"></div>
+          <div class="viz-bar hi" style="height:88%"></div>
+          <div class="viz-bar" style="height:72%"></div>
+          <div class="viz-bar" style="height:55%"></div>
+          <div class="viz-bar hi" style="height:80%"></div>
+          <div class="viz-bar" style="height:68%"></div>
+          <div class="viz-bar" style="height:92%"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="services-head">
+    <h2>Quatre pratiques, un seul interlocuteur.</h2>
+    <p>Un cabinet dirigé par Benoit Maillard, qui engage son nom sur chaque mission et choisit ses engagements pour que la qualité soit tenue.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="svc svc-featured">
+      <div class="svc-badge">Pratique phare</div>
+      <h3>Conseil en infrastructures IT</h3>
+      <p>Schémas directeurs, trajectoires cloud, décisions d'architecture. Vingt ans d'expérience terrain sur Azure, AWS, OCI, VMware, Oracle, à destination des directions qui veulent que leurs choix techniques servent leurs choix business.</p>
+      <div>
+        <span class="svc-tag">Cloud hybride</span>
+        <span class="svc-tag">FinOps</span>
+        <span class="svc-tag">Migrations</span>
+        <span class="svc-tag">Résilience</span>
+        <span class="svc-tag">Datacenter</span>
+      </div>
+    </div>
+
+    <div class="svc">
+      <h3>Manager de transition</h3>
+      <p>Reprise de direction IT en période de vacance ou sur un projet en difficulté. Les jalons tiennent, la passation se prépare dès l'arrivée.</p>
+      <span class="svc-tag">DSI intérim</span>
+      <span class="svc-tag">Reprise projet</span>
+    </div>
+
+    <div class="svc">
+      <h3>Formations dirigeants IA</h3>
+      <p>Acculturation COMEX / CODIR aux enjeux stratégiques de l'IA. Pas de démos, pas de hype. Un cadrage sérieux pour décider sans se raconter d'histoires.</p>
+      <span class="svc-tag">Masterclass</span>
+      <span class="svc-tag">Cadrage</span>
+    </div>
+
+    <div class="svc svc-wide">
+      <h3>Sourcing freelance IT</h3>
+      <p>Un vivier qualifié personnellement, pas une marketplace. Nous engageons notre nom auprès du candidat comme auprès de vous, et suivons chaque mission jusqu'au bout.</p>
+      <span class="svc-tag">Architectes Cloud</span>
+      <span class="svc-tag">DevOps / SRE</span>
+      <span class="svc-tag">Cyber</span>
+      <span class="svc-tag">Data / IA</span>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="cta-box">
+    <div>
+      <h2>Vous avez une décision à prendre. Parlons-en.</h2>
+      <p>Un premier échange, une heure, sans engagement. Nous arrivons avec des questions, nous repartons avec un diagnostic de départ.</p>
+    </div>
+    <div class="cta-contacts">
+      <a class="cta-contact" href="mailto:contact@lumax-consulting.fr">
+        contact@lumax-consulting.fr
+        <span class="mono">email</span>
+      </a>
+      <a class="cta-contact" href="tel:+33664744059">
+        +33 6 64 74 40 59
+        <span class="mono">tél</span>
+      </a>
+      <a class="cta-contact" href="https://www.linkedin.com/in/benoitmaillard/">
+        Benoit Maillard
+        <span class="mono">linkedin</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>Lumax Consulting · SIREN 930 883 657 · Fontenay-sous-Bois</div>
+  <div>
+    <a href="#">Mentions légales</a>
+    <a href="#">Confidentialité</a>
+    <a href="#">GitHub</a>
+  </div>
+</footer>
+
+</body>
+</html>

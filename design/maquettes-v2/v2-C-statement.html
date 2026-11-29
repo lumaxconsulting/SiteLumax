@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumax Consulting — Direction C — Statement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --white: #FFFFFF;
+    --black: #0A0A0A;
+    --grey-95: #F2F2F2;
+    --grey-70: #B3B3B3;
+    --grey-40: #666666;
+    --klein: #002FA7;
+    --klein-soft: #4769D5;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--white);
+    color: var(--black);
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .display {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    line-height: 0.88;
+    font-variation-settings: "opsz" 96;
+  }
+
+  /* ──────── Navigation ──────── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.6rem 2.5rem;
+    mix-blend-mode: difference;
+  }
+  .nav-logo {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: -0.03em;
+    color: var(--white);
+    text-decoration: none;
+  }
+  .nav-links {
+    display: flex;
+    gap: 2.2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding-bottom: 2px;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s;
+  }
+  .nav-links a:hover { border-bottom-color: var(--white); }
+
+  /* ──────── Hero ──────── */
+  .hero {
+    min-height: 100vh;
+    padding: 9rem 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .hero-headline {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+    font-size: clamp(3.5rem, 13vw, 14rem);
+    line-height: 0.82;
+    letter-spacing: -0.055em;
+    color: var(--black);
+    margin-top: 1rem;
+    font-variation-settings: "opsz" 96;
+  }
+  .hero-headline .accent {
+    color: var(--klein);
+    font-style: italic;
+    font-weight: 700;
+  }
+
+  .hero-foot {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 3rem;
+    align-items: end;
+    margin-top: 4rem;
+  }
+  .hero-foot p {
+    font-size: 1.15rem;
+    line-height: 1.45;
+    max-width: 38rem;
+    color: var(--black);
+  }
+  .hero-meta {
+    font-size: 0.85rem;
+    color: var(--grey-40);
+    line-height: 1.7;
+  }
+  .hero-meta div strong { color: var(--black); font-weight: 600; }
+  .hero-actions { display: flex; flex-direction: column; gap: 0.6rem; align-items: flex-start; }
+  .btn {
+    display: inline-block;
+    padding: 1rem 1.6rem;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.98rem;
+    font-family: inherit;
+    transition: all 0.2s;
+  }
+  .btn-primary {
+    background: var(--klein);
+    color: var(--white);
+  }
+  .btn-primary:hover { background: var(--black); }
+  .btn-ghost {
+    background: transparent;
+    color: var(--black);
+    border-bottom: 2px solid var(--black);
+    padding: 1rem 0;
+  }
+  .btn-ghost:hover { color: var(--klein); border-bottom-color: var(--klein); }
+
+  /* ──────── Statement en bleu Klein (block couleur pleine) ──────── */
+  .statement {
+    background: var(--klein);
+    color: var(--white);
+    padding: 7rem 2.5rem;
+    overflow: hidden;
+  }
+  .statement-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  .statement h2 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 500;
+    font-size: clamp(2.2rem, 5vw, 4.8rem);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    max-width: 22ch;
+    font-variation-settings: "opsz" 96;
+  }
+  .statement h2 em {
+    font-style: italic;
+    color: var(--white);
+    opacity: 0.6;
+  }
+
+  /* ──────── Services ──────── */
+  .services {
+    padding: 7rem 2.5rem 4rem;
+  }
+  .services-head {
+    max-width: 1400px;
+    margin: 0 auto 4rem;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3rem;
+    align-items: end;
+  }
+  .services-head h2 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+    font-size: clamp(3rem, 7vw, 6.5rem);
+    line-height: 0.88;
+    letter-spacing: -0.045em;
+    color: var(--black);
+    font-variation-settings: "opsz" 96;
+  }
+  .services-head p {
+    color: var(--grey-40);
+    font-size: 1rem;
+    padding-bottom: 0.8rem;
+  }
+
+  .svc-row {
+    max-width: 1400px;
+    margin: 0 auto;
+    border-top: 1.5px solid var(--black);
+  }
+  .svc {
+    display: grid;
+    grid-template-columns: 1fr 2.5fr 1.5fr;
+    gap: 3rem;
+    padding: 3.5rem 0;
+    border-bottom: 1.5px solid var(--black);
+    align-items: start;
+    transition: background 0.3s;
+    position: relative;
+  }
+  .svc:hover { background: rgba(0,47,167,0.03); }
+  .svc:hover .svc-num { color: var(--klein); }
+  .svc-num {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 500;
+    font-size: 4rem;
+    letter-spacing: -0.04em;
+    color: var(--grey-70);
+    line-height: 0.85;
+    transition: color 0.3s;
+  }
+  .svc-body h3 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 500;
+    font-size: 2.3rem;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: 1rem;
+    color: var(--black);
+  }
+  .svc-body p {
+    color: var(--grey-40);
+    font-size: 1rem;
+    line-height: 1.55;
+    max-width: 44rem;
+  }
+  .svc-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    align-content: start;
+  }
+  .svc-tags span {
+    display: inline-block;
+    padding: 0.4rem 0.9rem;
+    background: var(--white);
+    border: 1.5px solid var(--black);
+    font-size: 0.82rem;
+    font-weight: 500;
+  }
+
+  /* ──────── Scroll horizontal — moment orchestré ──────── */
+  .ticker {
+    overflow: hidden;
+    border-top: 1.5px solid var(--black);
+    border-bottom: 1.5px solid var(--black);
+    padding: 1.5rem 0;
+    background: var(--white);
+  }
+  .ticker-track {
+    display: flex;
+    gap: 3rem;
+    animation: scroll 40s linear infinite;
+    white-space: nowrap;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 500;
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+    color: var(--black);
+  }
+  .ticker-track span { display: flex; align-items: center; gap: 3rem; }
+  .ticker-track span::after {
+    content: '●';
+    color: var(--klein);
+    font-size: 0.6em;
+  }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* ──────── CTA ──────── */
+  .cta {
+    padding: 8rem 2.5rem;
+    background: var(--black);
+    color: var(--white);
+  }
+  .cta-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+  .cta-inner h2 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.6rem, 6vw, 5.5rem);
+    line-height: 0.88;
+    letter-spacing: -0.045em;
+    font-variation-settings: "opsz" 96;
+  }
+  .cta-inner h2 em { font-style: italic; color: var(--klein-soft); }
+  .cta-contacts { display: flex; flex-direction: column; gap: 1rem; }
+  .cta-contact {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.2rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: border-color 0.2s;
+  }
+  .cta-contact:hover { border-bottom-color: var(--white); }
+  .cta-contact small { color: var(--grey-70); font-size: 0.78rem; font-weight: 500; }
+
+  /* ──────── Footer ──────── */
+  footer {
+    padding: 2.5rem;
+    background: var(--black);
+    color: var(--grey-70);
+    border-top: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  footer a { color: var(--grey-70); text-decoration: none; margin-left: 1.5rem; }
+  footer a:hover { color: var(--white); }
+
+  @media (max-width: 900px) {
+    nav { padding: 1.2rem 1.5rem; }
+    .nav-links { gap: 1rem; }
+    .nav-links li:nth-child(-n+2) { display: none; }
+    .hero { padding: 7rem 1.5rem 3rem; }
+    .hero-foot, .services-head, .svc, .cta-inner {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    .svc { padding: 2.5rem 0; }
+    .svc-num { font-size: 2.5rem; }
+    .svc-body h3 { font-size: 1.6rem; }
+    .statement, .services, .cta { padding-left: 1.5rem; padding-right: 1.5rem; }
+    .ticker-track { font-size: 1.3rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Lumax</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#references">Références</a></li>
+    <li><a href="/freelances.html">Freelances</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1 class="hero-headline">
+    Décider,<br>
+    pas <span class="accent">subir.</span>
+  </h1>
+
+  <div class="hero-foot">
+    <p>Lumax Consulting accompagne les directions générales et les COMEX sur leurs décisions d'infrastructure, de transformation cloud et de gouvernance IA. Un seul interlocuteur, Benoit Maillard, qui engage son nom.</p>
+    <div class="hero-meta">
+      <div><strong>Benoit Maillard</strong></div>
+      <div>Transition manager et conseil</div>
+      <div>Fontenay-sous-Bois</div>
+      <div>EURL · 2024</div>
+    </div>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">Démarrer une conversation</a>
+      <a href="#services" class="btn btn-ghost">Voir les services</a>
+    </div>
+  </div>
+</section>
+
+<section class="statement">
+  <div class="statement-inner">
+    <h2>
+      Vingt ans à construire et réparer des systèmes qui portent des usages critiques. <em>La seule exigence qui reste, c'est la clarté.</em>
+    </h2>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Azure</span><span>AWS</span><span>OCI</span><span>VMware</span><span>M365</span><span>SDWAN</span><span>Oracle</span><span>Kubernetes</span><span>Terraform</span>
+    <span>Azure</span><span>AWS</span><span>OCI</span><span>VMware</span><span>M365</span><span>SDWAN</span><span>Oracle</span><span>Kubernetes</span><span>Terraform</span>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="services-head">
+    <h2>Quatre<br>pratiques.</h2>
+    <p>Chaque engagement commence par une lecture lente de la situation. Pas de template de livrable, pas de méthode brandée. Du travail, documenté, et une passation qui laisse la main.</p>
+  </div>
+
+  <div class="svc-row">
+    <article class="svc">
+      <div class="svc-num">01</div>
+      <div class="svc-body">
+        <h3>Conseil en infrastructures IT</h3>
+        <p>Schémas directeurs, trajectoires cloud, décisions d'architecture, audits de performance et de coût. Vingt ans d'expérience terrain sur les environnements hybrides des grands groupes français.</p>
+      </div>
+      <div class="svc-tags">
+        <span>Cloud hybride</span><span>FinOps</span><span>PRA</span>
+      </div>
+    </article>
+
+    <article class="svc">
+      <div class="svc-num">02</div>
+      <div class="svc-body">
+        <h3>Manager de transition</h3>
+        <p>Reprise de direction IT en période de vacance, sur un projet en difficulté, ou en préfiguration de poste. Les équipes continuent d'avancer, les jalons tiennent, la passation se prépare dès le premier jour.</p>
+      </div>
+      <div class="svc-tags">
+        <span>DSI intérim</span><span>Reprise projet</span>
+      </div>
+    </article>
+
+    <article class="svc">
+      <div class="svc-num">03</div>
+      <div class="svc-body">
+        <h3>Formations dirigeants et IA</h3>
+        <p>Acculturation d'un COMEX ou d'un CODIR aux enjeux stratégiques de l'IA. Pas de démos spectaculaires, pas de promesses. Un cadrage sérieux, des cas d'usage qualifiés, une feuille de route défendable.</p>
+      </div>
+      <div class="svc-tags">
+        <span>Masterclass</span><span>Cadrage</span><span>Gouvernance</span>
+      </div>
+    </article>
+
+    <article class="svc">
+      <div class="svc-num">04</div>
+      <div class="svc-body">
+        <h3>Sourcing freelance IT</h3>
+        <p>Un vivier qualifié personnellement, pas une marketplace. Nous engageons notre nom auprès du candidat comme auprès de vous, et suivons chaque mission jusqu'à sa livraison finale.</p>
+      </div>
+      <div class="svc-tags">
+        <span>Architecture</span><span>Cyber</span><span>Data</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="cta-inner">
+    <h2>
+      Parlons<br>
+      <em>maintenant.</em>
+    </h2>
+    <div class="cta-contacts">
+      <a class="cta-contact" href="mailto:contact@lumax-consulting.fr">
+        <div><small>Correspondance</small><br>contact@lumax-consulting.fr</div>
+      </a>
+      <a class="cta-contact" href="tel:+33664744059">
+        <div><small>Téléphone direct</small><br>+33 6 64 74 40 59</div>
+      </a>
+      <a class="cta-contact" href="https://www.linkedin.com/in/benoitmaillard/">
+        <div><small>Profil</small><br>Benoit Maillard</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>Lumax Consulting · SIREN 930 883 657 · Fontenay-sous-Bois</div>
+  <div>
+    <a href="#">Mentions légales</a>
+    <a href="#">Confidentialité</a>
+  </div>
+</footer>
+
+</body>
+</html>

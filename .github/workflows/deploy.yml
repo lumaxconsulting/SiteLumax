@@ -1,0 +1,63 @@
+# Déploiement automatique vers l'hébergement OVH mutualisé
+#
+# À chaque push sur main, le contenu de public/ est synchronisé en FTPS
+# vers /www/ chez OVH. Lancement manuel possible depuis l'onglet Actions.
+#
+# Secrets à créer dans Settings → Secrets and variables → Actions :
+#   FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+# Tant qu'ils n'existent pas, le workflow s'arrête sans rien déployer.
+# Voir docs/GUIDE-GITHUB-ACTIONS-OVH.md.
+
+name: Déployer sur OVH
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "public/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-ovh
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Synchronisation FTPS vers OVH
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Vérifier la présence des secrets FTP
+        id: check
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+        run: |
+          if [ -z "$FTP_SERVER" ]; then
+            echo "Secrets FTP absents : déploiement ignoré."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Récupération du code
+        if: steps.check.outputs.ready == 'true'
+        uses: actions/checkout@v4
+
+      - name: Déploiement FTPS vers OVH
+        if: steps.check.outputs.ready == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./public/
+          server-dir: /www/
+          state-name: .ftp-deploy-sync-state.json
+          exclude: |
+            **/.DS_Store
+          dry-run: false
+          log-level: standard
+          dangerous-clean-slate: false

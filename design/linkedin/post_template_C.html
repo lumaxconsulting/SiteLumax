@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin: 0; padding: 0; }
+  .post {
+    width: 1080px;
+    height: 1080px;
+    background: #0B1220;
+    position: relative;
+    overflow: hidden;
+    font-family: Georgia, serif;
+  }
+  .grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(#1F2B45 1px, transparent 1px),
+      linear-gradient(90deg, #1F2B45 1px, transparent 1px);
+    background-size: 180px 180px;
+    opacity: 0.5;
+  }
+  .glow {
+    position: absolute;
+    bottom: -200px;
+    left: -200px;
+    width: 900px;
+    height: 900px;
+    background: radial-gradient(circle, rgba(192, 132, 87, 0.12) 0%, transparent 60%);
+  }
+  .corner-brand {
+    position: absolute;
+    top: 60px;
+    left: 60px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 48px;
+    color: #F5F1EA;
+  }
+  .corner-dot {
+    position: absolute;
+    top: 88px;
+    left: 100px;
+    width: 10px;
+    height: 10px;
+    background: #C08457;
+    border-radius: 50%;
+  }
+  .corner-label {
+    position: absolute;
+    top: 70px;
+    right: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    color: #C08457;
+    letter-spacing: 3px;
+  }
+  .content {
+    position: absolute;
+    left: 60px;
+    right: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+  }
+  .pre-label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #C08457;
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+  }
+  .number {
+    font-family: Georgia, serif;
+    font-size: 340px;
+    font-weight: 700;
+    color: #F5F1EA;
+    line-height: 1;
+    letter-spacing: -8px;
+    margin-bottom: 20px;
+  }
+  .number em {
+    color: #E6A06B;
+    font-style: italic;
+  }
+  .accent {
+    width: 80px;
+    height: 4px;
+    background: #C08457;
+    margin: 30px auto 40px;
+  }
+  .caption {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 42px;
+    color: #F5F1EA;
+    line-height: 1.3;
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  .footer-brand {
+    position: absolute;
+    bottom: 60px;
+    left: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #F5F1EA;
+    letter-spacing: 3px;
+  }
+  .footer-url {
+    position: absolute;
+    bottom: 60px;
+    right: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #A9A9B3;
+    letter-spacing: 1px;
+  }
+  .footer-line {
+    position: absolute;
+    bottom: 95px;
+    left: 60px;
+    width: 40px;
+    height: 2px;
+    background: #C08457;
+  }
+</style>
+</head>
+<body>
+
+<!-- TEMPLATE C — Chiffre clé / statistique -->
+<div class="post">
+  <div class="grid"></div>
+  <div class="glow"></div>
+
+  <div class="corner-brand">L</div>
+  <div class="corner-dot"></div>
+  <div class="corner-label">CHIFFRE · LUMAX</div>
+
+  <div class="content">
+    <div class="pre-label">SELON LES DERNIÈRES ÉTUDES</div>
+    <div class="number"><em>73%</em></div>
+    <div class="accent"></div>
+    <div class="caption">des dirigeants déclarent ne pas maîtriser les enjeux stratégiques de l'IA dans leur entreprise.</div>
+  </div>
+
+  <div class="footer-line"></div>
+  <div class="footer-brand">LUMAX CONSULTING</div>
+  <div class="footer-url">lumax-consulting.fr</div>
+</div>
+
+</body>
+</html>
