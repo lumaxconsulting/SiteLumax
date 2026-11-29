@@ -1,1332 +1,312 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Lumax Consulting — Conseil IT, Management de Transition, Acculturation IA &amp; Sourcing Freelance</title>
-<meta name="description" content="Lumax Consulting accompagne les directions générales et COMEX : conseil en infrastructures IT, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance. Basés à Fontenay-sous-Bois." />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumax Consulting — Conseil IT, management de transition, acculturation IA et sourcing freelance</title>
+<meta name="description" content="Lumax Consulting accompagne les directions générales et COMEX : conseil en infrastructures IT, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance. Basés à Fontenay-sous-Bois.">
+<link rel="canonical" href="https://lumax-consulting.fr/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lumax Consulting — L'infrastructure IT de vos engagements critiques">
+<meta property="og:description" content="Conseil en infrastructures IT, management de transition, acculturation IA des dirigeants et sourcing freelance.">
+<meta property="og:url" content="https://lumax-consulting.fr/">
+<meta property="og:locale" content="fr_FR">
 
-<!-- ═══════════ FAVICONS ═══════════ -->
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-<link rel="shortcut icon" href="/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<link rel="manifest" href="/site.webmanifest" />
-<meta name="theme-color" content="#0B1220" />
-<!-- ═══════════ FIN FAVICONS ═══════════ -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#07090F">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
 
-<!-- ═══════════ MATOMO ANALYTICS ═══════════
-     Suivi d'audience self-hosted, RGPD-compliant (sans cookies, sans bandeau)
-     Dashboard : https://stats.lumax-consulting.fr
-     ═══════════════════════════════════════ -->
+<!-- Matomo self-hosted, sans cookies (exemption CNIL) -->
 <script>
   var _paq = window._paq = window._paq || [];
-  /* Anonymisation et respect de la vie privée */
-  _paq.push(['disableCookies']);              // Mode sans cookies → pas de bandeau obligatoire
-  _paq.push(['setDoNotTrack', true]);          // Respecte l'en-tête DNT du navigateur
+  _paq.push(['disableCookies']);
+  _paq.push(['setDoNotTrack', true]);
   _paq.push(['trackPageView']);
   _paq.push(['enableLinkTracking']);
   (function() {
     var u = "https://stats.lumax-consulting.fr/";
     _paq.push(['setTrackerUrl', u + 'matomo.php']);
-    _paq.push(['setSiteId', '1']);             // ← Vérifier l'ID dans Matomo (généralement 1 pour le premier site)
+    _paq.push(['setSiteId', '1']);
     var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
     g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
   })();
 </script>
-<noscript><p><img referrerpolicy="no-referrer-when-downgrade" src="https://stats.lumax-consulting.fr/matomo.php?idsite=1&amp;rec=1" style="border:0;" alt="" /></p></noscript>
-<!-- ═══════════ FIN MATOMO ═══════════ -->
 
-<style>
-  :root {
-    /* Palette — bleu nuit profond + accents cuivre/sable */
-    --ink: #0B1220;
-    --ink-2: #111A2E;
-    --ink-3: #1A2540;
-    --paper: #F5F1EA;
-    --paper-2: #ECE5D8;
-    --sand: #D9CFBB;
-    --copper: #C08457;
-    --copper-bright: #E6A06B;
-    --accent: #6BA3C5;
-    --line: rgba(245, 241, 234, 0.12);
-    --line-strong: rgba(245, 241, 234, 0.25);
-    --text-muted: rgba(245, 241, 234, 0.65);
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--ink);
-    color: var(--paper);
-    font-family: 'Manrope', sans-serif;
-    font-weight: 400;
-    line-height: 1.6;
-    overflow-x: hidden;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  /* ─────────── Typographie ─────────── */
-  h1, h2, h3, h4 {
-    font-family: 'Fraunces', serif;
-    font-weight: 400;
-    letter-spacing: -0.02em;
-    line-height: 1.05;
-  }
-  .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
-
-  a { color: inherit; text-decoration: none; }
-
-  /* ─────────── Navigation ─────────── */
-  nav.top {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    z-index: 100;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1.5rem 3rem;
-    background: rgba(11, 18, 32, 0.85);
-    backdrop-filter: blur(20px);
-    border-bottom: 1px solid var(--line);
-  }
-  nav.top .logo {
-    font-family: 'Fraunces', serif;
-    font-size: 1.4rem;
-    font-weight: 500;
-    letter-spacing: -0.02em;
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  nav.top .logo .dot {
-    width: 10px; height: 10px;
-    background: var(--copper);
-    border-radius: 50%;
-    box-shadow: 0 0 20px var(--copper-bright);
-  }
-  nav.top ul {
-    display: flex;
-    list-style: none;
-    gap: 2.5rem;
-  }
-  nav.top ul a {
-    font-size: 0.9rem;
-    font-weight: 500;
-    position: relative;
-    padding: 0.3rem 0;
-    transition: color 0.3s;
-  }
-  nav.top ul a::after {
-    content: '';
-    position: absolute;
-    bottom: 0; left: 0;
-    width: 0; height: 1px;
-    background: var(--copper);
-    transition: width 0.4s ease;
-  }
-  nav.top ul a:hover::after { width: 100%; }
-  nav.top .cta {
-    padding: 0.7rem 1.4rem;
-    border: 1px solid var(--copper);
-    color: var(--copper-bright);
-    border-radius: 2px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    transition: all 0.3s;
-  }
-  nav.top .cta:hover {
-    background: var(--copper);
-    color: var(--ink);
-  }
-  .burger { display: none; cursor: pointer; width: 28px; flex-direction: column; gap: 5px; }
-  .burger span { display: block; height: 2px; background: var(--paper); transition: 0.3s; }
-
-  /* ─────────── Hero ─────────── */
-  .hero {
-    min-height: 100vh;
-    padding: 10rem 3rem 3rem;
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 4rem;
-    overflow: hidden;
-  }
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    background:
-      radial-gradient(ellipse at 20% 30%, rgba(192, 132, 87, 0.18) 0%, transparent 50%),
-      radial-gradient(ellipse at 85% 70%, rgba(107, 163, 197, 0.12) 0%, transparent 50%);
-    z-index: 0;
-  }
-  .hero-grid {
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(var(--line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size: 80px 80px;
-    mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
-    opacity: 0.4;
-    z-index: 0;
-  }
-  .hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 1400px;
-    margin: 0 auto;
-    width: 100%;
-  }
-  .hero-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.7rem;
-    padding: 0.5rem 1rem;
-    border: 1px solid var(--line-strong);
-    border-radius: 50px;
-    margin-bottom: 2.5rem;
-    animation: fadeUp 0.8s ease;
-  }
-  .hero-tag .pulse {
-    width: 8px; height: 8px;
-    background: var(--copper);
-    border-radius: 50%;
-    animation: pulse 2s infinite;
-  }
-  @keyframes pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.5; transform: scale(1.3); }
-  }
-  .hero h1 {
-    font-size: clamp(3rem, 8vw, 7rem);
-    margin-bottom: 2rem;
-    max-width: 1200px;
-    animation: fadeUp 1s ease 0.1s backwards;
-  }
-  .hero h1 em {
-    font-style: italic;
-    color: var(--copper-bright);
-    font-weight: 300;
-  }
-  .hero h1 .accent-line {
-    position: relative;
-    display: inline-block;
-  }
-  .hero h1 .accent-line::after {
-    content: '';
-    position: absolute;
-    bottom: 8px; left: 0;
-    width: 100%; height: 2px;
-    background: var(--copper);
-    transform: scaleX(0);
-    transform-origin: left;
-    animation: drawLine 1.2s ease 1s forwards;
-  }
-  @keyframes drawLine {
-    to { transform: scaleX(1); }
-  }
-  .hero-desc {
-    font-size: 1.2rem;
-    color: var(--text-muted);
-    max-width: 620px;
-    margin-bottom: 3rem;
-    animation: fadeUp 1s ease 0.3s backwards;
-  }
-  .hero-actions {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-    animation: fadeUp 1s ease 0.5s backwards;
-  }
-  .btn {
-    padding: 1.1rem 2.2rem;
-    border-radius: 2px;
-    font-weight: 600;
-    font-size: 0.95rem;
-    transition: all 0.4s cubic-bezier(.2,.8,.2,1);
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
-    cursor: pointer;
-    border: none;
-    font-family: inherit;
-  }
-  .btn-primary {
-    background: var(--copper);
-    color: var(--ink);
-  }
-  .btn-primary:hover {
-    background: var(--copper-bright);
-    transform: translateY(-2px);
-    box-shadow: 0 10px 30px rgba(192, 132, 87, 0.3);
-  }
-  .btn-secondary {
-    background: transparent;
-    color: var(--paper);
-    border: 1px solid var(--line-strong);
-  }
-  .btn-secondary:hover {
-    border-color: var(--paper);
-    background: rgba(245, 241, 234, 0.05);
-  }
-  .btn .arrow { transition: transform 0.3s; }
-  .btn:hover .arrow { transform: translateX(4px); }
-
-  .hero-stats {
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 2rem;
-    flex-wrap: wrap;
-    z-index: 2;
-    padding-top: 2rem;
-    border-top: 1px solid var(--line);
-    animation: fadeUp 1s ease 0.7s backwards;
-    margin-top: auto;
-  }
-  .hero-stat { display: flex; flex-direction: column; gap: 0.3rem; }
-  .hero-stat .num {
-    font-family: 'Fraunces', serif;
-    font-size: 2.4rem;
-    font-weight: 300;
-    color: var(--paper);
-  }
-  .hero-stat .label {
-    font-size: 0.8rem;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-  }
-  .hero-scroll {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    color: var(--text-muted);
-    font-size: 0.8rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-  .hero-scroll .line {
-    width: 40px; height: 1px;
-    background: var(--text-muted);
-    position: relative;
-    overflow: hidden;
-  }
-  .hero-scroll .line::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: var(--copper);
-    animation: scrollLine 2.5s ease-in-out infinite;
-  }
-  @keyframes scrollLine {
-    0% { transform: translateX(-100%); }
-    50% { transform: translateX(0); }
-    100% { transform: translateX(100%); }
-  }
-
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(30px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  /* ─────────── Sections génériques ─────────── */
-  section { padding: 8rem 3rem; position: relative; }
-  .container { max-width: 1400px; margin: 0 auto; }
-  .section-head {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 4rem;
-    margin-bottom: 5rem;
-    align-items: end;
-  }
-  .section-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
-    color: var(--copper-bright);
-    margin-bottom: 1rem;
-  }
-  .section-label::before {
-    content: '';
-    width: 30px; height: 1px;
-    background: var(--copper);
-  }
-  .section-title {
-    font-size: clamp(2.2rem, 4.5vw, 4rem);
-  }
-  .section-title em {
-    font-style: italic;
-    color: var(--copper-bright);
-    font-weight: 300;
-  }
-  .section-intro {
-    font-size: 1.1rem;
-    color: var(--text-muted);
-    max-width: 560px;
-  }
-
-  /* ─────────── About ─────────── */
-  .about {
-    background: var(--ink-2);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-  }
-  .about-grid {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 6rem;
-    align-items: center;
-  }
-  .about-text p {
-    font-size: 1.15rem;
-    margin-bottom: 1.5rem;
-    color: var(--text-muted);
-  }
-  .about-text p:first-of-type::first-letter {
-    font-family: 'Fraunces', serif;
-    font-size: 4rem;
-    float: left;
-    line-height: 0.9;
-    margin: 0.2rem 0.6rem 0 0;
-    color: var(--copper-bright);
-    font-weight: 300;
-  }
-  .about-highlight {
-    padding: 3rem;
-    border: 1px solid var(--line-strong);
-    position: relative;
-    background:
-      linear-gradient(135deg, rgba(192, 132, 87, 0.08), transparent);
-  }
-  .about-highlight::before {
-    content: '';
-    position: absolute;
-    top: -1px; left: -1px;
-    width: 40px; height: 40px;
-    border-top: 2px solid var(--copper);
-    border-left: 2px solid var(--copper);
-  }
-  .about-highlight::after {
-    content: '';
-    position: absolute;
-    bottom: -1px; right: -1px;
-    width: 40px; height: 40px;
-    border-bottom: 2px solid var(--copper);
-    border-right: 2px solid var(--copper);
-  }
-  .about-highlight .quote {
-    font-family: 'Fraunces', serif;
-    font-size: 1.8rem;
-    font-style: italic;
-    line-height: 1.3;
-    font-weight: 300;
-    margin-bottom: 1.5rem;
-  }
-  .about-highlight .signature {
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-  }
-
-  /* ─────────── Services ─────────── */
-  .services-list {
-    display: flex;
-    flex-direction: column;
-  }
-  .service {
-    display: grid;
-    grid-template-columns: 100px 1fr 2fr 80px;
-    gap: 3rem;
-    padding: 3rem 0;
-    border-top: 1px solid var(--line);
-    align-items: start;
-    position: relative;
-    transition: all 0.4s;
-    cursor: pointer;
-  }
-  .service:last-child { border-bottom: 1px solid var(--line); }
-  .service::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 1px;
-    background: var(--copper);
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.6s;
-  }
-  .service:hover::before { transform: scaleX(1); }
-  .service:hover { padding-left: 1rem; }
-  .service:hover h3 { color: var(--copper-bright); }
-  .service .num {
-    font-family: 'Fraunces', serif;
-    font-size: 1.2rem;
-    color: var(--copper);
-    font-style: italic;
-  }
-  .service h3 {
-    font-size: 2.2rem;
-    font-weight: 400;
-    transition: color 0.3s;
-  }
-  .service .desc {
-    color: var(--text-muted);
-    font-size: 1rem;
-  }
-  .service .desc ul {
-    list-style: none;
-    margin-top: 1.2rem;
-  }
-  .service .desc li {
-    padding: 0.4rem 0;
-    padding-left: 1.2rem;
-    position: relative;
-    font-size: 0.95rem;
-  }
-  .service .desc li::before {
-    content: '→';
-    position: absolute;
-    left: 0;
-    color: var(--copper);
-  }
-  .service .icon-wrap {
-    display: flex;
-    justify-content: flex-end;
-    align-items: start;
-  }
-  .service .icon {
-    width: 60px; height: 60px;
-    border: 1px solid var(--line-strong);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--copper-bright);
-    transition: all 0.4s;
-  }
-  .service:hover .icon {
-    background: var(--copper);
-    color: var(--ink);
-    border-color: var(--copper);
-    transform: rotate(-10deg);
-  }
-
-  /* ─────────── Approche ─────────── */
-  .approach {
-    background: var(--ink-2);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-  }
-  .approach-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 2rem;
-    margin-top: 4rem;
-  }
-  .approach-card {
-    padding: 2.5rem 1.5rem;
-    border: 1px solid var(--line);
-    position: relative;
-    transition: all 0.4s;
-    background: var(--ink);
-  }
-  .approach-card:hover {
-    border-color: var(--copper);
-    transform: translateY(-6px);
-  }
-  .approach-card .step {
-    font-family: 'Fraunces', serif;
-    font-style: italic;
-    font-size: 4rem;
-    color: var(--copper);
-    line-height: 1;
-    margin-bottom: 1.5rem;
-    opacity: 0.4;
-  }
-  .approach-card h4 {
-    font-size: 1.4rem;
-    margin-bottom: 0.8rem;
-  }
-  .approach-card p {
-    color: var(--text-muted);
-    font-size: 0.95rem;
-  }
-
-  /* ─────────── Secteurs ─────────── */
-  .sectors-marquee {
-    overflow: hidden;
-    padding: 3rem 0;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    background: var(--ink);
-  }
-  .marquee-track {
-    display: flex;
-    gap: 4rem;
-    animation: marquee 40s linear infinite;
-    white-space: nowrap;
-  }
-  .marquee-item {
-    font-family: 'Fraunces', serif;
-    font-size: 2.5rem;
-    font-style: italic;
-    font-weight: 300;
-    color: var(--paper);
-    display: flex;
-    align-items: center;
-    gap: 4rem;
-  }
-  .marquee-item::after {
-    content: '✦';
-    color: var(--copper);
-    font-size: 1.5rem;
-  }
-  @keyframes marquee {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-  }
-
-  /* ─────────── Insights (LinkedIn embeds) ─────────── */
-  .insights {
-    background: var(--ink-2);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-  }
-  .insights-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 2rem;
-  }
-  .insight-embed {
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    overflow: hidden;
-    background: #fff;
-    transition: all 0.4s cubic-bezier(.2,.8,.2,1);
-    position: relative;
-    min-height: 500px;
-  }
-  .insight-embed:hover {
-    border-color: var(--copper);
-    transform: translateY(-4px);
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
-  }
-  .insight-embed::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 3px;
-    background: linear-gradient(90deg, var(--copper), var(--copper-bright));
-    z-index: 2;
-  }
-  .insight-embed iframe {
-    width: 100%;
-    height: 560px;
-    border: none;
-    display: block;
-  }
-
-  .insights-cta {
-    margin-top: 3rem;
-    display: flex;
-    justify-content: center;
-  }
-
-  /* ─────────── Contact ─────────── */
-  .contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.3fr;
-    gap: 6rem;
-  }
-  .contact-info h3 {
-    font-size: 1.4rem;
-    margin-bottom: 1rem;
-    color: var(--copper-bright);
-  }
-  .contact-info p { color: var(--text-muted); margin-bottom: 2.5rem; }
-  .contact-detail {
-    display: flex;
-    gap: 1.2rem;
-    padding: 1.5rem 0;
-    border-top: 1px solid var(--line);
-    align-items: center;
-  }
-  .contact-detail:last-child { border-bottom: 1px solid var(--line); }
-  .contact-detail .label {
-    font-size: 0.75rem;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    margin-bottom: 0.3rem;
-  }
-  .contact-detail .value { font-size: 1.05rem; }
-  .contact-detail .icon {
-    color: var(--copper);
-    font-size: 1.3rem;
-  }
-
-  form {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-  .form-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-  }
-  .field { position: relative; }
-  .field label {
-    display: block;
-    font-size: 0.75rem;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    margin-bottom: 0.6rem;
-  }
-  .field input, .field textarea, .field select {
-    width: 100%;
-    background: transparent;
-    border: none;
-    border-bottom: 1px solid var(--line-strong);
-    padding: 0.8rem 0;
-    color: var(--paper);
-    font-family: inherit;
-    font-size: 1rem;
-    transition: border-color 0.3s;
-  }
-  .field select {
-    appearance: none;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path fill='%23C08457' d='M6 9L1 4h10z'/></svg>");
-    background-repeat: no-repeat;
-    background-position: right 0.5rem center;
-  }
-  .field select option { background: var(--ink); color: var(--paper); }
-  .field input:focus, .field textarea:focus, .field select:focus {
-    outline: none;
-    border-bottom-color: var(--copper);
-  }
-  .field textarea { resize: vertical; min-height: 120px; }
-  .checkbox-field {
-    display: flex;
-    gap: 0.8rem;
-    align-items: flex-start;
-    font-size: 0.85rem;
-    color: var(--text-muted);
-  }
-  .checkbox-field input { width: auto; margin-top: 4px; accent-color: var(--copper); }
-  .form-submit { margin-top: 1rem; align-self: flex-start; }
-  .form-success {
-    padding: 1.2rem;
-    background: rgba(192, 132, 87, 0.15);
-    border-left: 3px solid var(--copper);
-    color: var(--copper-bright);
-    font-size: 0.95rem;
-    display: none;
-  }
-  .form-success.active { display: block; animation: fadeUp 0.5s ease; }
-
-  /* ─────────── Footer ─────────── */
-  footer {
-    background: var(--ink-2);
-    border-top: 1px solid var(--line);
-    padding: 5rem 3rem 2rem;
-  }
-  .footer-grid {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr 1fr;
-    gap: 3rem;
-    margin-bottom: 4rem;
-  }
-  .footer-brand .logo {
-    font-family: 'Fraunces', serif;
-    font-size: 2rem;
-    font-weight: 400;
-    margin-bottom: 1rem;
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  .footer-brand .logo .dot {
-    width: 12px; height: 12px;
-    background: var(--copper);
-    border-radius: 50%;
-  }
-  .footer-brand p {
-    color: var(--text-muted);
-    max-width: 320px;
-    font-size: 0.95rem;
-  }
-  .footer-col h5 {
-    font-family: 'Manrope', sans-serif;
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    color: var(--copper-bright);
-    margin-bottom: 1.5rem;
-    font-weight: 600;
-  }
-  .footer-col ul { list-style: none; }
-  .footer-col li { margin-bottom: 0.7rem; }
-  .footer-col a {
-    color: var(--text-muted);
-    font-size: 0.95rem;
-    transition: color 0.3s;
-  }
-  .footer-col a:hover { color: var(--copper-bright); }
-  .footer-bottom {
-    display: flex;
-    justify-content: space-between;
-    padding-top: 2rem;
-    border-top: 1px solid var(--line);
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    flex-wrap: wrap;
-    gap: 1rem;
-  }
-  .footer-bottom a { color: var(--text-muted); }
-  .footer-bottom a:hover { color: var(--copper-bright); }
-
-  /* ─────────── Mentions légales (modal/page cachée) ─────────── */
-  .legal-page {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: var(--ink);
-    z-index: 200;
-    overflow-y: auto;
-    padding: 5rem 3rem;
-  }
-  .legal-page.active { display: block; }
-  .legal-content {
-    max-width: 900px;
-    margin: 0 auto;
-  }
-  .legal-close {
-    position: absolute;
-    top: 2rem;
-    right: 3rem;
-    background: transparent;
-    border: 1px solid var(--line-strong);
-    color: var(--paper);
-    padding: 0.6rem 1.4rem;
-    cursor: pointer;
-    font-family: inherit;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    font-size: 0.8rem;
-    border-radius: 2px;
-    transition: all 0.3s;
-  }
-  .legal-close:hover {
-    background: var(--copper);
-    color: var(--ink);
-    border-color: var(--copper);
-  }
-  .legal-content h2 {
-    font-size: 2.8rem;
-    margin-bottom: 3rem;
-  }
-  .legal-content h3 {
-    font-size: 1.4rem;
-    margin-top: 2.5rem;
-    margin-bottom: 1rem;
-    color: var(--copper-bright);
-  }
-  .legal-content p, .legal-content li {
-    color: var(--text-muted);
-    margin-bottom: 0.8rem;
-    font-size: 0.98rem;
-  }
-  .legal-content ul { padding-left: 1.5rem; }
-  .legal-content strong { color: var(--paper); }
-
-  /* ─────────── Responsive ─────────── */
-  @media (max-width: 1024px) {
-    .section-head { grid-template-columns: 1fr; gap: 1.5rem; }
-    .about-grid { grid-template-columns: 1fr; gap: 3rem; }
-    .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
-    .approach-grid { grid-template-columns: repeat(2, 1fr); }
-    .insights-grid { grid-template-columns: repeat(2, 1fr); }
-    .footer-grid { grid-template-columns: 1fr 1fr; }
-    .service { grid-template-columns: 60px 1fr 60px; }
-    .service .desc { grid-column: 1 / -1; margin-top: 1rem; }
-  }
-  @media (max-width: 768px) {
-    nav.top { padding: 1rem 1.5rem; }
-    nav.top ul { display: none; position: fixed; top: 70px; left: 0; right: 0; flex-direction: column; background: var(--ink-2); padding: 2rem; border-bottom: 1px solid var(--line); }
-    nav.top ul.open { display: flex; }
-    nav.top .cta { display: none; }
-    .burger { display: flex; }
-    section { padding: 5rem 1.5rem; }
-    .hero { padding: 8rem 1.5rem 4rem; }
-    .hero-stats { flex-direction: column; align-items: flex-start; padding-top: 2rem; }
-    .hero-scroll { display: none; }
-    .form-row { grid-template-columns: 1fr; }
-    .approach-grid { grid-template-columns: 1fr; }
-    .insights-grid { grid-template-columns: 1fr; }
-    .footer-grid { grid-template-columns: 1fr; }
-    .footer-bottom { flex-direction: column; }
-    .service h3 { font-size: 1.6rem; }
-    .marquee-item { font-size: 1.6rem; }
-    footer { padding: 3rem 1.5rem 2rem; }
-    .legal-page { padding: 4rem 1.5rem; }
-    .legal-close { top: 1rem; right: 1.5rem; }
-  }
-
-  /* ─────────── Reveal on scroll ─────────── */
-  .reveal {
-    opacity: 0;
-    transform: translateY(40px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-  }
-  .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Lumax Consulting",
+  "url": "https://lumax-consulting.fr/",
+  "email": "contact@lumax-consulting.fr",
+  "telephone": "+33664744059",
+  "address": { "@type": "PostalAddress", "addressLocality": "Fontenay-sous-Bois", "postalCode": "94120", "addressCountry": "FR" },
+  "areaServed": ["FR", "EU"],
+  "sameAs": ["https://www.linkedin.com/company/lumax-consulting/"]
+}
+</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Aller au contenu</a>
 
-<!-- ══════════ NAV ══════════ -->
-<nav class="top">
-  <a href="#" class="logo"><span class="dot"></span>Lumax <em style="font-style:italic;font-weight:300">Consulting</em></a>
-  <ul id="navList">
-    <li><a href="#about">À propos</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#approche">Approche</a></li>
-    <li><a href="#insights">Insights</a></li>
-    <li><a href="freelances.html">Freelances</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <a href="#contact" class="cta">Nous contacter →</a>
-  <div class="burger" onclick="document.getElementById('navList').classList.toggle('open')">
-    <span></span><span></span><span></span>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo" aria-label="Lumax Consulting, accueil">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect width="24" height="24" rx="6" fill="url(#lg)"/>
+        <path d="M7 7v10h10" stroke="#fff" stroke-width="2" stroke-linecap="square"/>
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#8B5FFC"/><stop offset="1" stop-color="#5BC0EB"/></linearGradient></defs>
+      </svg>
+      Lumax <small>Consulting</small>
+    </a>
+    <nav aria-label="Navigation principale" style="flex:1">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#approche">Approche</a></li>
+        <li><a href="/references.html">Références</a></li>
+        <li><a href="/#insights">Insights</a></li>
+        <li><a href="/freelances.html">Freelances</a></li>
+        <li><a href="/#a-propos">À propos</a></li>
+      </ul>
+    </nav>
+    <a href="/#contact" class="nav-cta">Prendre contact</a>
+    <button class="burger" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Ouvrir le menu"><span></span></button>
   </div>
-</nav>
+</header>
 
-<!-- ══════════ HERO ══════════ -->
+<main id="main">
+
+<!-- Hero -->
 <section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-content">
-    <div class="hero-tag">
-      <span class="pulse"></span>
-      <span class="mono">Conseil IT · Transition · IA · Sourcing Freelance</span>
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow"><span class="dot-live" aria-hidden="true"></span>Conseil IT · Transition · IA · Sourcing freelance</span>
+      <h1>L'infrastructure IT de vos engagements <span class="grad">critiques</span>, pilotée avec sérieux.</h1>
+      <p class="hero-lead">Lumax Consulting accompagne les directions générales et les DSI dans la conception, le pilotage et la transmission des savoirs autour de leurs infrastructures critiques. Pour garder la main sur vos décisions techniques sans sacrifier le rythme.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Prendre rendez-vous</a>
+        <a href="#services" class="btn btn-ghost">Découvrir nos services</a>
+      </div>
     </div>
-    <h1>
-      Concevoir des <em>infrastructures IT</em><br>
-      <span class="accent-line">résilientes</span>, piloter<br>
-      votre transformation.
-    </h1>
-    <p class="hero-desc">
-      Lumax Consulting accompagne les directions SI et les équipes techniques dans la conception, le pilotage et la transmission des savoirs autour de leurs infrastructures critiques.
-    </p>
-    <div class="hero-actions">
-      <a href="#contact" class="btn btn-primary">Prendre rendez-vous <span class="arrow">→</span></a>
-      <a href="#services" class="btn btn-secondary">Découvrir nos services</a>
-    </div>
-  </div>
-  <div class="hero-stats">
-    <div class="hero-stat">
-      <span class="num">15+</span>
-      <span class="label">Années d'expertise</span>
-    </div>
-    <div class="hero-stat">
-      <span class="num">4</span>
-      <span class="label">Domaines d'intervention</span>
-    </div>
-    <div class="hero-stat">
-      <span class="num">100%</span>
-      <span class="label">Sur-mesure</span>
-    </div>
-    <div class="hero-scroll">
-      <span class="line"></span>
-      <span>Scroll</span>
-    </div>
+
+    <aside class="panel" aria-label="Lumax en chiffres">
+      <div class="panel-head">
+        <span class="panel-title">Lumax · tableau de bord</span>
+        <span class="panel-status"><span class="dot-live" aria-hidden="true"></span>disponible</span>
+      </div>
+      <dl class="metrics">
+        <div class="metric"><dt>années d'expertise</dt><dd>15+</dd></div>
+        <div class="metric"><dt>domaines d'intervention</dt><dd>4</dd></div>
+        <div class="metric"><dt>délai de réponse</dt><dd>48 h</dd></div>
+        <div class="metric"><dt>approche</dt><dd>Sur-mesure</dd></div>
+      </dl>
+      <div class="chart" aria-hidden="true">
+        <i style="height:30%"></i><i style="height:45%;animation-delay:.04s"></i><i style="height:38%;animation-delay:.08s"></i><i class="hi" style="height:62%;animation-delay:.12s"></i><i style="height:50%;animation-delay:.16s"></i><i style="height:70%;animation-delay:.2s"></i><i class="hi" style="height:88%;animation-delay:.24s"></i><i style="height:72%;animation-delay:.28s"></i><i style="height:55%;animation-delay:.32s"></i><i class="hi" style="height:80%;animation-delay:.36s"></i><i style="height:68%;animation-delay:.4s"></i><i style="height:92%;animation-delay:.44s"></i>
+      </div>
+      <div class="panel-foot" aria-hidden="true"><span>France &amp; Europe</span><span>Fontenay-sous-Bois</span></div>
+    </aside>
   </div>
 </section>
 
-<!-- ══════════ ABOUT ══════════ -->
-<section class="about" id="about">
-  <div class="container">
+<!-- Services -->
+<section class="section" id="services">
+  <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <span class="section-label mono">À propos</span>
-        <h2 class="section-title">Un partenaire<br><em>engagé</em>, des résultats durables.</h2>
+        <span class="kicker">Nos expertises</span>
+        <h2>Quatre pratiques, une même exigence.</h2>
       </div>
-      <p class="section-intro">
-        Depuis notre siège de Fontenay-sous-Bois, nous aidons les organisations à transformer leurs infrastructures IT en avantages stratégiques.
-      </p>
+      <p>Conseil, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance : quatre leviers complémentaires pour piloter votre transformation de bout en bout.</p>
     </div>
 
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p>
-          Lumax Consulting est née d'une conviction simple : les infrastructures IT ne sont pas qu'un sujet technique — elles sont le socle de votre capacité à innover, à servir vos clients et à anticiper l'avenir.
-        </p>
-        <p>
-          Nous intervenons là où les enjeux sont élevés : conception d'architectures complexes, pilotage de projets critiques, remise à niveau de compétences internes. Notre méthode combine expertise technique pointue et compréhension fine des réalités opérationnelles.
-        </p>
-        <p>
-          Chaque mission est pensée comme un partenariat : nous ne livrons pas des recommandations, nous les faisons aboutir — avec vos équipes, au rythme de votre organisation.
-        </p>
-      </div>
-      <div class="about-highlight reveal">
-        <p class="quote">
-          « Nous croyons qu'une infrastructure bien pensée est celle que l'on finit par oublier — parce qu'elle fait simplement son travail, chaque jour, sans bruit. »
-        </p>
-        <p class="signature">— La direction, Lumax Consulting</p>
-      </div>
-    </div>
-  </div>
-</section>
+    <div class="bento">
+      <article class="card card-featured span-rows reveal">
+        <span class="badge">Pratique phare</span>
+        <h3>Conseil en infrastructures IT</h3>
+        <p>Audit, conception et optimisation de vos environnements techniques, du datacenter au cloud hybride, avec une approche centrée sur la résilience, la sécurité et la maîtrise des coûts.</p>
+        <ul class="checklist">
+          <li>Audit et schéma directeur infrastructure</li>
+          <li>Architecture cloud, hybride et on-premise</li>
+          <li>Stratégie de résilience et plan de continuité</li>
+          <li>Optimisation FinOps et rationalisation</li>
+        </ul>
+        <ul class="tags" aria-label="Thèmes">
+          <li class="tag">Cloud hybride</li><li class="tag">FinOps</li><li class="tag">Migrations</li><li class="tag">Résilience</li><li class="tag">Datacenter</li>
+        </ul>
+      </article>
 
-<!-- ══════════ SERVICES ══════════ -->
-<section id="services">
-  <div class="container">
-    <div class="section-head reveal">
-      <div>
-        <span class="section-label mono">Nos expertises</span>
-        <h2 class="section-title">Quatre expertises,<br>une <em>même exigence</em>.</h2>
-      </div>
-      <p class="section-intro">
-        Conseil, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance : quatre leviers complémentaires pour piloter votre transformation de bout en bout.
-      </p>
-    </div>
+      <article class="card reveal">
+        <div class="icon-box" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a4 4 0 014-4h8a4 4 0 014 4v2"/></svg>
+        </div>
+        <h3>Management de transition</h3>
+        <p>Nous prenons la main sur vos équipes IT le temps nécessaire pour conduire une transformation, combler un départ stratégique ou sécuriser une phase critique.</p>
+        <ul class="checklist">
+          <li>Direction de projet de transformation IT</li>
+          <li>Pilotage d'équipes infrastructure et production</li>
+          <li>Intérim de DSI ou de responsable technique</li>
+          <li>Gestion de crise et redressement d'activité</li>
+        </ul>
+      </article>
 
-    <div class="services-list">
+      <article class="card reveal">
+        <div class="icon-box" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a5 5 0 00-5 5c0 1.5.7 2.8 1.7 3.7.8.7 1.3 1.7 1.3 2.8V15h4v-1.5c0-1.1.5-2.1 1.3-2.8A5 5 0 0012 2z"/><path d="M9 18h6M10 21h4"/></svg>
+        </div>
+        <h3>Formations dirigeants et IA</h3>
+        <p>Des programmes pour COMEX et CODIR : acculturation à l'intelligence artificielle, simplification des enjeux technologiques, décision éclairée. La transformation commence au sommet.</p>
+        <ul class="checklist">
+          <li>Acculturation IA pour COMEX et CODIR</li>
+          <li>Masterclass : enjeux, risques et opportunités de l'IA</li>
+          <li>Ateliers : cadrer une feuille de route IA</li>
+          <li>Vulgarisation des sujets tech complexes</li>
+        </ul>
+      </article>
 
-      <div class="service reveal">
-        <span class="num">01/</span>
-        <h3>Conseil en<br>Infrastructures IT</h3>
-        <div class="desc">
-          <p>Audit, conception et optimisation de vos environnements techniques — du datacenter au cloud hybride — avec une approche centrée sur la résilience, la sécurité et la maîtrise des coûts.</p>
-          <ul>
-            <li>Audit et schéma directeur infrastructure</li>
-            <li>Architecture cloud, hybride et on-premise</li>
-            <li>Stratégie de résilience et plan de continuité</li>
-            <li>Optimisation FinOps et rationalisation</li>
-          </ul>
+      <article class="card span-2 reveal">
+        <div class="icon-box" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/><circle cx="11" cy="11" r="3"/></svg>
         </div>
-        <div class="icon-wrap">
-          <div class="icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <rect x="3" y="3" width="18" height="6" rx="1"/>
-              <rect x="3" y="15" width="18" height="6" rx="1"/>
-              <path d="M7 6h.01M7 18h.01"/>
-            </svg>
-          </div>
-        </div>
-      </div>
-
-      <div class="service reveal">
-        <span class="num">02/</span>
-        <h3>Manager<br>de Transition</h3>
-        <div class="desc">
-          <p>Nous prenons la main sur vos équipes IT le temps nécessaire pour conduire une transformation, combler un départ stratégique ou sécuriser une phase critique.</p>
-          <ul>
-            <li>Direction de projet de transformation IT</li>
-            <li>Pilotage d'équipes infrastructure & production</li>
-            <li>Intérim de DSI ou de responsable technique</li>
-            <li>Crisis management et redressement d'activité</li>
-          </ul>
-        </div>
-        <div class="icon-wrap">
-          <div class="icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="12" cy="8" r="4"/>
-              <path d="M4 21v-2a4 4 0 014-4h8a4 4 0 014 4v2"/>
-              <path d="M18 3l2 2-2 2M22 5h-4"/>
-            </svg>
-          </div>
-        </div>
-      </div>
-
-      <div class="service reveal">
-        <span class="num">03/</span>
-        <h3>Formations<br>Dirigeants &amp; IA</h3>
-        <div class="desc">
-          <p>Des programmes conçus pour les cadres dirigeants, COMEX et CODIR : acculturation à l'Intelligence Artificielle, simplification des enjeux technologiques, prise de décision éclairée. Parce que la transformation commence au sommet.</p>
-          <ul>
-            <li>Acculturation IA pour COMEX &amp; CODIR</li>
-            <li>Masterclass dirigeants : enjeux, risques et opportunités de l'IA</li>
-            <li>Ateliers stratégiques : cadrer une feuille de route IA</li>
-            <li>Simplification &amp; vulgarisation des sujets tech complexes</li>
-          </ul>
-        </div>
-        <div class="icon-wrap">
-          <div class="icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 2a5 5 0 00-5 5c0 1.5.7 2.8 1.7 3.7.8.7 1.3 1.7 1.3 2.8V15h4v-1.5c0-1.1.5-2.1 1.3-2.8A5 5 0 0012 2z"/>
-              <path d="M9 18h6M10 21h4"/>
-            </svg>
-          </div>
-        </div>
-      </div>
-
-      <div class="service reveal">
-        <span class="num">04/</span>
-        <h3>Sourcing<br>Freelance IT</h3>
-        <div class="desc">
-          <p>Identifier, qualifier et mobiliser les bons profils freelance au bon moment. Nous mettons à votre service notre réseau d'experts indépendants — architectes, chefs de projet, ingénieurs — rigoureusement sélectionnés pour répondre à vos besoins ponctuels ou stratégiques.</p>
-          <ul>
-            <li>Sourcing ciblé d'experts IT indépendants</li>
-            <li>Qualification technique &amp; référencement</li>
-            <li>Placement rapide sur missions courtes ou longues</li>
-            <li>Accompagnement contractuel et suivi de mission</li>
-          </ul>
-        </div>
-        <div class="icon-wrap">
-          <div class="icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="11" cy="11" r="7"/>
-              <path d="M21 21l-4.35-4.35"/>
-              <circle cx="11" cy="11" r="3"/>
-            </svg>
-          </div>
-        </div>
-      </div>
-
+        <h3>Sourcing freelance IT</h3>
+        <p>Identifier, qualifier et mobiliser les bons profils freelance au bon moment. Notre réseau d'experts indépendants (architectes, chefs de projet, ingénieurs) est sélectionné avec soin pour vos besoins ponctuels ou stratégiques.</p>
+        <ul class="checklist">
+          <li>Sourcing ciblé d'experts IT indépendants</li>
+          <li>Qualification technique et référencement</li>
+          <li>Placement rapide sur missions courtes ou longues</li>
+          <li>Accompagnement contractuel et suivi de mission</li>
+        </ul>
+        <ul class="tags" aria-label="Profils">
+          <li class="tag">Architectes cloud</li><li class="tag">DevOps / SRE</li><li class="tag">Cyber</li><li class="tag">Data / IA</li>
+        </ul>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ══════════ SECTEURS MARQUEE ══════════ -->
-<div class="sectors-marquee">
-  <div class="marquee-track">
-    <span class="marquee-item">Banque & Finance</span>
-    <span class="marquee-item">Industrie</span>
-    <span class="marquee-item">Secteur Public</span>
-    <span class="marquee-item">Santé</span>
-    <span class="marquee-item">Retail</span>
-    <span class="marquee-item">Services</span>
-    <span class="marquee-item">Banque & Finance</span>
-    <span class="marquee-item">Industrie</span>
-    <span class="marquee-item">Secteur Public</span>
-    <span class="marquee-item">Santé</span>
-    <span class="marquee-item">Retail</span>
-    <span class="marquee-item">Services</span>
+<!-- Secteurs -->
+<div class="sectors" aria-label="Secteurs accompagnés">
+  <div class="sectors-track">
+    <span>Banque &amp; finance</span><span>Industrie</span><span>Secteur public</span><span>Santé</span><span>Retail</span><span>Services</span>
+    <span aria-hidden="true">Banque &amp; finance</span><span aria-hidden="true">Industrie</span><span aria-hidden="true">Secteur public</span><span aria-hidden="true">Santé</span><span aria-hidden="true">Retail</span><span aria-hidden="true">Services</span>
   </div>
 </div>
 
-<!-- ══════════ APPROCHE ══════════ -->
-<section class="approach" id="approche">
-  <div class="container">
+<!-- Approche -->
+<section class="section" id="approche">
+  <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <span class="section-label mono">Notre approche</span>
-        <h2 class="section-title">Une <em>méthode</em>,<br>quatre étapes.</h2>
+        <span class="kicker">Notre approche</span>
+        <h2>Une méthode en quatre étapes.</h2>
       </div>
-      <p class="section-intro">
-        De la première conversation à la transmission finale, nous avançons avec rigueur, transparence et pragmatisme.
-      </p>
+      <p>De la première conversation à la transmission finale, nous avançons avec rigueur, transparence et pragmatisme.</p>
     </div>
+    <ol class="steps" style="list-style:none">
+      <li class="card step reveal"><h3>Écouter</h3><p>Comprendre votre contexte, vos contraintes et la réalité vécue par vos équipes avant toute recommandation.</p></li>
+      <li class="card step reveal"><h3>Diagnostiquer</h3><p>Évaluer objectivement l'existant, identifier les risques et cartographier les leviers de progrès.</p></li>
+      <li class="card step reveal"><h3>Exécuter</h3><p>Piloter la mise en œuvre avec vos équipes, avec des jalons clairs et mesurables.</p></li>
+      <li class="card step reveal"><h3>Transmettre</h3><p>Former, documenter et outiller vos équipes pour que l'autonomie succède à l'accompagnement.</p></li>
+    </ol>
+  </div>
+</section>
 
-    <div class="approach-grid">
-      <div class="approach-card reveal">
-        <div class="step">i</div>
-        <h4>Écouter</h4>
-        <p>Comprendre votre contexte, vos contraintes et la réalité vécue par vos équipes avant toute recommandation.</p>
+<!-- À propos -->
+<section class="section" id="a-propos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker">À propos</span>
+        <h2>Un partenaire engagé, des résultats durables.</h2>
       </div>
-      <div class="approach-card reveal">
-        <div class="step">ii</div>
-        <h4>Diagnostiquer</h4>
-        <p>Évaluer objectivement l'existant, identifier les risques et cartographier les leviers de progrès.</p>
+      <p>Depuis Fontenay-sous-Bois, nous aidons les organisations à transformer leurs infrastructures IT en avantages stratégiques.</p>
+    </div>
+    <div class="about-grid">
+      <div class="card about-text reveal">
+        <p>Lumax Consulting est née d'une conviction simple : les infrastructures IT ne sont pas qu'un sujet technique. Elles sont le socle de votre capacité à innover, à servir vos clients et à anticiper l'avenir.</p>
+        <p>Nous intervenons là où les enjeux sont élevés : conception d'architectures complexes, pilotage de projets critiques, montée en compétences des équipes internes. Notre méthode combine expertise technique pointue et compréhension fine des réalités opérationnelles.</p>
+        <p>Chaque mission est pensée comme un partenariat : nous ne livrons pas des recommandations, nous les faisons aboutir, avec vos équipes et au rythme de votre organisation.</p>
       </div>
-      <div class="approach-card reveal">
-        <div class="step">iii</div>
-        <h4>Exécuter</h4>
-        <p>Piloter la mise en œuvre main dans la main avec vos équipes, avec des jalons clairs et mesurables.</p>
-      </div>
-      <div class="approach-card reveal">
-        <div class="step">iv</div>
-        <h4>Transmettre</h4>
-        <p>Former, documenter et outiller vos équipes pour que l'autonomie succède à l'accompagnement.</p>
-      </div>
+      <figure class="card card-featured quote-card reveal">
+        <blockquote>« Une infrastructure bien pensée est celle que l'on finit par oublier, parce qu'elle fait simplement son travail, chaque jour, sans bruit. »</blockquote>
+        <figcaption>La direction, Lumax Consulting</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- ══════════ INSIGHTS (LinkedIn) ══════════ -->
-<section class="insights" id="insights">
-  <div class="container">
+<!-- Insights -->
+<section class="section" id="insights">
+  <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <span class="section-label mono">Insights &amp; publications</span>
-        <h2 class="section-title">Notre regard sur<br>l'<em>IA</em> et la transformation.</h2>
+        <span class="kicker">Insights &amp; publications</span>
+        <h2>Notre regard sur l'IA et la transformation.</h2>
       </div>
-      <p class="section-intro">
-        Retrouvez nos analyses, prises de position et retours terrain publiés régulièrement sur LinkedIn — pensés pour les dirigeants qui veulent comprendre avant d'agir.
-      </p>
+      <p>Analyses, prises de position et retours terrain publiés sur LinkedIn, pour les dirigeants qui veulent comprendre avant d'agir.</p>
     </div>
-
-    <div class="insights-grid">
-
-      <div class="insight-embed reveal">
-        <iframe
-          src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7424357905568780288"
-          allowfullscreen=""
-          title="Post LinkedIn Lumax Consulting 1"
-          loading="lazy"
-        ></iframe>
-      </div>
-
-      <div class="insight-embed reveal">
-        <iframe
-          src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7422940155767926784"
-          allowfullscreen=""
-          title="Post LinkedIn Lumax Consulting 2"
-          loading="lazy"
-        ></iframe>
-      </div>
-
-      <div class="insight-embed reveal">
-        <iframe
-          src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7422197325378326528"
-          allowfullscreen=""
-          title="Post LinkedIn Lumax Consulting 3"
-          loading="lazy"
-        ></iframe>
-      </div>
-
-      <div class="insight-embed reveal">
-        <iframe
-          src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7417830502650404864"
-          allowfullscreen=""
-          title="Post LinkedIn Lumax Consulting 4"
-          loading="lazy"
-        ></iframe>
-      </div>
-
+    <div class="embeds">
+      <div class="embed reveal"><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7424357905568780288" title="Publication LinkedIn de Lumax Consulting (1)" loading="lazy" allowfullscreen></iframe></div>
+      <div class="embed reveal"><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7422940155767926784" title="Publication LinkedIn de Lumax Consulting (2)" loading="lazy" allowfullscreen></iframe></div>
+      <div class="embed reveal"><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7422197325378326528" title="Publication LinkedIn de Lumax Consulting (3)" loading="lazy" allowfullscreen></iframe></div>
+      <div class="embed reveal"><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7417830502650404864" title="Publication LinkedIn de Lumax Consulting (4)" loading="lazy" allowfullscreen></iframe></div>
     </div>
-
-    <div class="insights-cta reveal">
-      <a href="https://www.linkedin.com/company/lumax-consulting/" target="_blank" rel="noopener" class="btn btn-secondary">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11.01-4.12 2.06 2.06 0 01-.01 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/></svg>
-        Suivre Lumax Consulting sur LinkedIn <span class="arrow">→</span>
-      </a>
+    <div class="center">
+      <a href="https://www.linkedin.com/company/lumax-consulting/" target="_blank" rel="noopener" class="btn btn-ghost">Suivre Lumax Consulting sur LinkedIn</a>
     </div>
   </div>
 </section>
 
-<!-- ══════════ CONTACT ══════════ -->
-<section id="contact">
-  <div class="container">
+<!-- Contact -->
+<section class="section" id="contact">
+  <div class="wrap">
     <div class="section-head reveal">
       <div>
-        <span class="section-label mono">Entrons en contact</span>
-        <h2 class="section-title">Parlons de votre<br><em>prochain projet</em>.</h2>
+        <span class="kicker">Entrons en contact</span>
+        <h2>Vous avez une décision à prendre. Parlons-en.</h2>
       </div>
-      <p class="section-intro">
-        Un audit à lancer, un manager à remplacer, un CODIR à former à l'IA, un expert freelance à mobiliser ? Décrivez-nous votre besoin — nous vous répondons sous 48 heures.
-      </p>
+      <p>Un audit à lancer, un manager à remplacer, un CODIR à former à l'IA, un expert freelance à mobiliser ? Décrivez votre besoin : nous répondons sous 48 heures.</p>
     </div>
 
     <div class="contact-grid">
-      <div class="contact-info reveal">
+      <div class="card card-featured reveal">
         <h3>Nos coordonnées</h3>
-        <p>Notre équipe est disponible du lundi au vendredi, de 9h à 18h. Nous intervenons partout en France et en Europe.</p>
-
-        <div class="contact-detail">
-          <span class="icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
-          </span>
-          <div>
-            <div class="label">Adresse</div>
-            <div class="value">Fontenay-sous-Bois, 94120<br>Val-de-Marne, France</div>
-          </div>
-        </div>
-
-        <div class="contact-detail">
-          <span class="icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M4 4h16c1 0 2 1 2 2v12c0 1-1 2-2 2H4c-1 0-2-1-2-2V6c0-1 1-2 2-2z"/>
-              <path d="M22 6l-10 7L2 6"/>
-            </svg>
-          </span>
-          <div>
-            <div class="label">Email</div>
-            <div class="value">contact@lumax-consulting.fr</div>
-          </div>
-        </div>
-
-        <div class="contact-detail">
-          <span class="icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.72 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0122 16.92z"/>
-            </svg>
-          </span>
-          <div>
-            <div class="label">Téléphone</div>
-            <div class="value">+33 (0)6 64 74 40 59</div>
-          </div>
-        </div>
-
-        <div class="contact-detail">
-          <span class="icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11.01-4.12 2.06 2.06 0 01-.01 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/>
-            </svg>
-          </span>
-          <div>
-            <div class="label">LinkedIn</div>
-            <div class="value">
-              <a href="https://www.linkedin.com/company/lumax-consulting/" target="_blank" rel="noopener" style="color:var(--paper);border-bottom:1px solid var(--line-strong);transition:border-color 0.3s;" onmouseover="this.style.borderColor='var(--copper)'" onmouseout="this.style.borderColor='var(--line-strong)'">linkedin.com/company/lumax-consulting →</a>
-            </div>
-          </div>
-        </div>
+        <p>Du lundi au vendredi, de 9 h à 18 h. Nous intervenons partout en France et en Europe.</p>
+        <ul class="contact-list">
+          <li><a class="contact-item" href="mailto:contact@lumax-consulting.fr">contact@lumax-consulting.fr <span class="mono">email</span></a></li>
+          <li><a class="contact-item" href="tel:+33664744059">+33 (0)6 64 74 40 59 <span class="mono">téléphone</span></a></li>
+          <li><a class="contact-item" href="https://www.linkedin.com/company/lumax-consulting/" target="_blank" rel="noopener">Lumax Consulting <span class="mono">linkedin</span></a></li>
+          <li><span class="contact-item">Fontenay-sous-Bois (94120) <span class="mono">adresse</span></span></li>
+        </ul>
       </div>
 
-      <form class="reveal" id="contactForm" onsubmit="return submitForm(event)">
-        <!-- Honeypot anti-spam : invisible pour les humains, rempli par les bots -->
-        <div style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true">
+      <form class="card form reveal" data-endpoint="send.php" data-success="Message envoyé. Nous vous répondons sous 48 heures.">
+        <div class="honeypot" aria-hidden="true">
           <label for="website">Ne pas remplir ce champ</label>
-          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
         </div>
-
-        <div class="form-row">
-          <div class="field">
-            <label for="firstname">Prénom *</label>
-            <input type="text" id="firstname" name="firstname" required />
-          </div>
-          <div class="field">
-            <label for="lastname">Nom *</label>
-            <input type="text" id="lastname" name="lastname" required />
-          </div>
+        <div class="row">
+          <div class="field"><label for="firstname">Prénom *</label><input type="text" id="firstname" name="firstname" autocomplete="given-name" required></div>
+          <div class="field"><label for="lastname">Nom *</label><input type="text" id="lastname" name="lastname" autocomplete="family-name" required></div>
         </div>
-        <div class="form-row">
-          <div class="field">
-            <label for="email">Email professionnel *</label>
-            <input type="email" id="email" name="email" required />
-          </div>
-          <div class="field">
-            <label for="company">Entreprise</label>
-            <input type="text" id="company" name="company" />
-          </div>
+        <div class="row">
+          <div class="field"><label for="email">E-mail professionnel *</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div class="field"><label for="company">Entreprise</label><input type="text" id="company" name="company" autocomplete="organization"></div>
         </div>
-        <div class="form-row">
-          <div class="field">
-            <label for="phone">Téléphone</label>
-            <input type="tel" id="phone" name="phone" />
-          </div>
+        <div class="row">
+          <div class="field"><label for="phone">Téléphone</label><input type="tel" id="phone" name="phone" autocomplete="tel"></div>
           <div class="field">
             <label for="subject">Votre besoin</label>
             <select id="subject" name="subject">
-              <option value="">— Sélectionnez un sujet —</option>
+              <option value="">Sélectionnez un sujet</option>
               <option>Conseil en Infrastructures IT</option>
               <option>Management de Transition</option>
               <option>Formation Dirigeants &amp; IA</option>
@@ -1335,295 +315,63 @@
             </select>
           </div>
         </div>
-        <div class="field">
-          <label for="message">Votre message *</label>
-          <textarea id="message" name="message" required placeholder="Décrivez votre contexte et vos objectifs..."></textarea>
-        </div>
-        <div class="checkbox-field">
-          <input type="checkbox" id="rgpd" name="rgpd" value="1" required />
-          <label for="rgpd" style="text-transform:none;letter-spacing:0;color:var(--text-muted);font-size:0.85rem;margin:0;">
-            J'accepte que mes données soient traitées par Lumax Consulting pour répondre à ma demande, conformément à la politique de confidentialité.
-          </label>
-        </div>
-        <div class="form-success" id="formSuccess">
-          ✓ Message envoyé. Nous vous répondons sous 48 heures.
-        </div>
-        <div class="form-success" id="formError" style="background:rgba(220,80,80,0.15);border-left-color:#DC5050;color:#FF9E9E;">
-          ✕ <span id="formErrorText">Une erreur est survenue. Merci de réessayer.</span>
-        </div>
-        <button type="submit" class="btn btn-primary form-submit" id="submitBtn">Envoyer le message <span class="arrow">→</span></button>
+        <div class="field"><label for="message">Votre message *</label><textarea id="message" name="message" required placeholder="Décrivez votre contexte et vos objectifs"></textarea></div>
+        <label class="check"><input type="checkbox" name="rgpd" value="1" required> <span>J'accepte que mes données soient traitées par Lumax Consulting pour répondre à ma demande, conformément à la <a href="/confidentialite.html">politique de confidentialité</a>.</span></label>
+        <div class="form-status ok" role="status" tabindex="-1"></div>
+        <div class="form-status err" role="alert" tabindex="-1"></div>
+        <button type="submit" class="btn btn-violet">Envoyer le message</button>
       </form>
     </div>
   </div>
 </section>
 
-<!-- ══════════ FOOTER ══════════ -->
-<footer>
-  <div class="container">
+</main>
+
+<footer class="footer">
+  <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="logo"><span class="dot"></span>Lumax Consulting</div>
+        <a href="/" class="logo" aria-label="Lumax Consulting, accueil">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6" fill="url(#lg)"/><path d="M7 7v10h10" stroke="#fff" stroke-width="2" stroke-linecap="square"/></svg>
+          Lumax <small>Consulting</small>
+        </a>
         <p>Conseil en infrastructures IT, management de transition, acculturation des dirigeants à l'IA et sourcing d'experts freelance. Fontenay-sous-Bois, France.</p>
       </div>
-      <div class="footer-col">
-        <h5>Expertises</h5>
+      <div>
+        <h2>Expertises</h2>
         <ul>
-          <li><a href="#services">Conseil IT</a></li>
-          <li><a href="#services">Management de transition</a></li>
-          <li><a href="#services">Formations Dirigeants &amp; IA</a></li>
-          <li><a href="freelances.html">Sourcing Freelance IT</a></li>
+          <li><a href="/#services">Conseil IT</a></li>
+          <li><a href="/#services">Management de transition</a></li>
+          <li><a href="/#services">Formations dirigeants &amp; IA</a></li>
+          <li><a href="/freelances.html">Sourcing freelance IT</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h5>Entreprise</h5>
+      <div>
+        <h2>Entreprise</h2>
         <ul>
-          <li><a href="#about">À propos</a></li>
-          <li><a href="#approche">Approche</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="/#a-propos">À propos</a></li>
+          <li><a href="/#approche">Approche</a></li>
+          <li><a href="/references.html">Références</a></li>
+          <li><a href="/freelances.html">Rejoindre le vivier</a></li>
+          <li><a href="/#contact">Contact</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h5>Légal</h5>
+      <div>
+        <h2>Légal</h2>
         <ul>
-          <li><a href="#" onclick="openLegal('mentions');return false;">Mentions légales</a></li>
-          <li><a href="#" onclick="openLegal('privacy');return false;">Confidentialité</a></li>
+          <li><a href="/mentions-legales.html">Mentions légales</a></li>
+          <li><a href="/confidentialite.html">Confidentialité</a></li>
+          <li><a href="https://www.linkedin.com/company/lumax-consulting/" target="_blank" rel="noopener">LinkedIn</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <div>© 2026 Lumax Consulting. Tous droits réservés.</div>
-      <div style="display:flex;align-items:center;gap:2rem;flex-wrap:wrap;">
-        <a href="https://www.linkedin.com/company/lumax-consulting/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:0.5rem;color:var(--text-muted);transition:color 0.3s;" onmouseover="this.style.color='var(--copper-bright)'" onmouseout="this.style.color='var(--text-muted)'">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11.01-4.12 2.06 2.06 0 01-.01 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/></svg>
-          LinkedIn
-        </a>
-        <div>SIREN 930 883 657 · RCS Créteil</div>
-      </div>
+      <span>© 2026 Lumax Consulting. Tous droits réservés.</span>
+      <span>SIREN 930 883 657 · RCS Créteil</span>
     </div>
   </div>
 </footer>
 
-<!-- ══════════ PAGE MENTIONS LÉGALES ══════════ -->
-<div class="legal-page" id="legalPage">
-  <button class="legal-close" onclick="closeLegal()">Fermer ✕</button>
-  <div class="legal-content" id="legalContent">
-    <!-- injecté dynamiquement -->
-  </div>
-</div>
-
-<script>
-  // ── Reveal on scroll ──────────────────────
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) e.target.classList.add('visible');
-    });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-  // ── Nav scroll effect ──────────────────────
-  const nav = document.querySelector('nav.top');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) nav.style.boxShadow = '0 4px 30px rgba(0,0,0,0.3)';
-    else nav.style.boxShadow = 'none';
-  });
-
-  // ── Fermeture du menu mobile ──────────────────────
-  const navList = document.getElementById('navList');
-
-  // Fermer le menu quand on clique sur un de ses liens
-  navList.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      navList.classList.remove('open');
-    });
-  });
-
-  // Fermer le menu si on clique en dehors (sur mobile)
-  document.addEventListener('click', (e) => {
-    const burger = document.querySelector('.burger');
-    if (
-      navList.classList.contains('open') &&
-      !navList.contains(e.target) &&
-      !burger.contains(e.target)
-    ) {
-      navList.classList.remove('open');
-    }
-  });
-
-  // ── Form submit (AJAX vers send.php) ──────────────────────
-  async function submitForm(e) {
-    e.preventDefault();
-    const form = e.target;
-    const btn = document.getElementById('submitBtn');
-    const successBox = document.getElementById('formSuccess');
-    const errorBox = document.getElementById('formError');
-    const errorText = document.getElementById('formErrorText');
-
-    // Reset affichage
-    successBox.classList.remove('active');
-    errorBox.classList.remove('active');
-
-    // État "envoi en cours"
-    const originalBtnHtml = btn.innerHTML;
-    btn.disabled = true;
-    btn.style.opacity = '0.6';
-    btn.style.cursor = 'wait';
-    btn.innerHTML = 'Envoi en cours...';
-
-    try {
-      const formData = new FormData(form);
-      const response = await fetch('send.php', {
-        method: 'POST',
-        body: formData
-      });
-
-      const data = await response.json();
-
-      if (data.success) {
-        successBox.classList.add('active');
-        form.reset();
-        setTimeout(() => successBox.classList.remove('active'), 8000);
-      } else {
-        errorText.textContent = data.message || 'Une erreur est survenue. Merci de réessayer.';
-        errorBox.classList.add('active');
-        setTimeout(() => errorBox.classList.remove('active'), 8000);
-      }
-    } catch (err) {
-      errorText.textContent = "Impossible d'envoyer le message. Vérifiez votre connexion ou contactez-nous par email.";
-      errorBox.classList.add('active');
-      setTimeout(() => errorBox.classList.remove('active'), 8000);
-    } finally {
-      btn.disabled = false;
-      btn.style.opacity = '';
-      btn.style.cursor = '';
-      btn.innerHTML = originalBtnHtml;
-    }
-
-    return false;
-  }
-
-  // ── Legal pages ──────────────────────
-  const legalContents = {
-    mentions: `
-      <h2>Mentions légales</h2>
-
-      <h3>Éditeur du site</h3>
-      <p><strong>Lumax Consulting</strong><br>
-      Forme juridique : EURL (entreprise unipersonnelle à responsabilité limitée)<br>
-      Capital social : 1 000 €<br>
-      Siège social : Fontenay-sous-Bois (94120), Val-de-Marne, France<br>
-      SIREN : 930 883 657<br>
-      SIRET (siège) : 930 883 657 00015<br>
-      RCS : Créteil — Immatriculée le 10/07/2024<br>
-      N° de TVA intracommunautaire : FR31930883657<br>
-      Email : contact@lumax-consulting.fr<br>
-      Téléphone : +33 (0)6 64 74 40 59</p>
-
-      <h3>Directeur de la publication</h3>
-      <p>Le représentant légal de Lumax Consulting.</p>
-
-      <h3>Hébergeur</h3>
-      <p><strong>OVH SAS</strong><br>
-      2 rue Kellermann — 59100 Roubaix — France<br>
-      Téléphone : +33 (0)9 72 10 10 07<br>
-      SAS au capital de 10 174 560 €<br>
-      RCS Lille Métropole 424 761 419<br>
-      Site web : <a href="https://www.ovhcloud.com" target="_blank" rel="noopener" style="color:var(--copper-bright);">www.ovhcloud.com</a></p>
-
-      <h3>Propriété intellectuelle</h3>
-      <p>L'ensemble des éléments constituant le site www.lumax-consulting.fr (textes, graphismes, logos, images, icônes, sons, vidéos, logiciels, bases de données, mise en forme) sont la propriété exclusive de Lumax Consulting ou font l'objet d'une autorisation d'usage.</p>
-      <p>Toute reproduction, représentation, modification, publication, transmission ou dénaturation, totale ou partielle, du site ou de son contenu, par quelque procédé que ce soit, et sur quelque support que ce soit, est interdite sans l'autorisation écrite préalable de Lumax Consulting.</p>
-
-      <h3>Responsabilité</h3>
-      <p>Les informations diffusées sur ce site sont fournies à titre indicatif. Lumax Consulting s'efforce d'en assurer l'exactitude et la mise à jour mais ne peut être tenu responsable des erreurs, d'une absence de disponibilité des informations ou de la présence de virus sur son site.</p>
-
-      <h3>Liens hypertextes</h3>
-      <p>Le site peut contenir des liens vers d'autres sites dont Lumax Consulting n'assure ni le contrôle ni la responsabilité quant à leur contenu. L'inclusion de liens vers des pages externes n'implique aucune approbation de leur contenu.</p>
-
-      <h3>Droit applicable</h3>
-      <p>Le présent site et ses mentions légales sont régis par le droit français. En cas de litige, les tribunaux français seront seuls compétents.</p>
-    `,
-
-    privacy: `
-      <h2>Politique de confidentialité</h2>
-
-      <h3>Responsable du traitement</h3>
-      <p>Les données collectées sur le site www.lumax-consulting.fr sont traitées par <strong>Lumax Consulting</strong>, EURL au capital de 1 000 €, dont le siège social est situé à Fontenay-sous-Bois (94120), immatriculée au RCS de Créteil sous le numéro 930 883 657.</p>
-      <p>Pour toute question relative au traitement de vos données personnelles, vous pouvez nous contacter à l'adresse : <strong>contact@lumax-consulting.fr</strong> ou au <strong>+33 (0)6 64 74 40 59</strong>.</p>
-
-      <h3>Données collectées</h3>
-      <p>Nous collectons les données que vous nous transmettez volontairement via notre formulaire de contact : nom, prénom, adresse email, numéro de téléphone, entreprise et contenu du message. Lors de l'envoi du formulaire, votre adresse IP est également enregistrée à des fins de sécurité et de lutte contre le spam.</p>
-
-      <h3>Finalités du traitement</h3>
-      <ul>
-        <li>Répondre à vos demandes de contact et de renseignement</li>
-        <li>Établir et maintenir une relation commerciale</li>
-        <li>Vous adresser, le cas échéant, des informations sur nos services</li>
-        <li>Assurer la sécurité du site et lutter contre les abus (spam, tentatives d'intrusion)</li>
-      </ul>
-
-      <h3>Base légale</h3>
-      <p>Le traitement repose sur votre consentement (formulaire de contact) et sur l'intérêt légitime de Lumax Consulting à répondre à vos sollicitations et à sécuriser ses outils numériques.</p>
-
-      <h3>Destinataires des données</h3>
-      <p>Vos données sont destinées exclusivement à Lumax Consulting. Elles ne sont ni vendues, ni louées, ni cédées à des tiers à des fins commerciales.</p>
-      <p>Les données transitent techniquement par les serveurs de notre hébergeur <strong>OVH SAS</strong> (2 rue Kellermann, 59100 Roubaix, France), soumis aux mêmes obligations de confidentialité et situé en Union européenne.</p>
-
-      <h3>Durée de conservation</h3>
-      <p>Les données du formulaire de contact sont conservées pendant la durée nécessaire au traitement de votre demande, et au maximum 3 ans à compter du dernier contact, sauf obligation légale de conservation plus longue.</p>
-      <p>Les journaux techniques (logs de sécurité, adresses IP) sont conservés pendant 12 mois maximum.</p>
-
-      <h3>Vos droits</h3>
-      <p>Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés modifiée, vous disposez des droits suivants sur vos données personnelles :</p>
-      <ul>
-        <li>Droit d'accès à vos données</li>
-        <li>Droit de rectification</li>
-        <li>Droit à l'effacement (« droit à l'oubli »)</li>
-        <li>Droit à la limitation du traitement</li>
-        <li>Droit à la portabilité</li>
-        <li>Droit d'opposition au traitement</li>
-        <li>Droit de définir des directives relatives au sort de vos données après votre décès</li>
-      </ul>
-      <p>Pour exercer ces droits, adressez votre demande par email à : <strong>contact@lumax-consulting.fr</strong>. Nous vous répondrons dans un délai maximum d'un mois.</p>
-      <p>Vous avez également le droit d'introduire une réclamation auprès de la CNIL, autorité de contrôle française en matière de protection des données : <a href="https://www.cnil.fr" target="_blank" rel="noopener" style="color:var(--copper-bright);">www.cnil.fr</a>.</p>
-
-      <h3>Cookies et traceurs</h3>
-      <p>Ce site utilise uniquement des cookies techniques strictement nécessaires à son bon fonctionnement (préférences d'affichage, session). Aucun cookie publicitaire, de profilage ou de traçage tiers n'est déposé.</p>
-      <p>La section « Insights » du site intègre des publications LinkedIn via des iframes officielles. En interagissant avec ces contenus, vous pouvez être soumis à la politique de confidentialité de LinkedIn (LinkedIn Ireland Unlimited Company).</p>
-
-      <h3>Mesure d'audience</h3>
-      <p>Lumax Consulting utilise <strong>Matomo Analytics</strong>, un outil de mesure d'audience open source que nous hébergeons nous-mêmes sur nos serveurs (OVH, France). Aucune donnée n'est transmise à des tiers.</p>
-      <p>Cette solution est configurée en mode strictement conforme aux recommandations de la CNIL :</p>
-      <ul>
-        <li>Anonymisation immédiate de votre adresse IP (troncation des 4 derniers octets)</li>
-        <li>Aucun cookie de traçage déposé sur votre navigateur</li>
-        <li>Respect du signal « Do Not Track » de votre navigateur</li>
-        <li>Données conservées 14 mois maximum, puis automatiquement supprimées</li>
-        <li>Aucun croisement avec d'autres traitements</li>
-      </ul>
-      <p>Conformément à la délibération CNIL du 27 juillet 2020, cette mesure d'audience strictement nécessaire à la gestion du site est exemptée de consentement préalable. Vous conservez néanmoins la possibilité de vous y opposer à tout moment en nous contactant.</p>
-
-      <h3>Sécurité</h3>
-      <p>Lumax Consulting met en œuvre les mesures techniques et organisationnelles appropriées pour protéger vos données contre toute perte, altération ou accès non autorisé : connexion HTTPS, formulaires protégés par mesures anti-spam, limitation des accès internes.</p>
-
-      <h3>Modifications</h3>
-      <p>La présente politique de confidentialité peut être modifiée à tout moment pour refléter l'évolution de nos pratiques ou de la réglementation. La version en vigueur est celle publiée à la date de votre visite sur le site.</p>
-    `
-  };
-
-  function openLegal(type) {
-    document.getElementById('legalContent').innerHTML = legalContents[type];
-    document.getElementById('legalPage').classList.add('active');
-    document.body.style.overflow = 'hidden';
-    window.scrollTo(0, 0);
-  }
-  function closeLegal() {
-    document.getElementById('legalPage').classList.remove('active');
-    document.body.style.overflow = 'auto';
-  }
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeLegal();
-  });
-</script>
-
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
