@@ -80,7 +80,9 @@ if (!empty($_POST['website'])) {
 
 // ─────────── RÉCUPÉRATION & NETTOYAGE ───────────
 function clean($value) {
-    return trim(strip_tags(htmlspecialchars($value ?? '', ENT_QUOTES, 'UTF-8')));
+    // Mail en texte brut : pas d'échappement HTML (sinon « d&#039;un »). Les balises sont retirées
+    // et les retours à la ligne dans les champs d'en-tête restent bloqués plus bas.
+    return trim(strip_tags($value ?? ''));
 }
 
 $firstname    = clean($_POST['firstname']    ?? '');
@@ -239,7 +241,8 @@ if ($cv_filename) {
 $boundary = 'lumax_boundary_' . md5(uniqid((string) mt_rand(), true));
 
 $headers  = "From: Lumax Consulting <{$expediteur}>\r\n";
-$headers .= "Reply-To: {$firstname} {$lastname} <{$email}>\r\n";
+$nom_entete = str_replace(['"', '<', '>', ',', ';'], '', "{$firstname} {$lastname}");
+$headers .= "Reply-To: \"{$nom_entete}\" <{$email}>\r\n";
 $headers .= "X-Mailer: PHP/" . phpversion() . "\r\n";
 $headers .= "MIME-Version: 1.0\r\n";
 
