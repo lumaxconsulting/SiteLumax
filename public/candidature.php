@@ -267,7 +267,8 @@ if ($cv_content) {
 }
 
 // ─────────── ENVOI ───────────
-$envoye = mail($destinataire, '=?UTF-8?B?' . base64_encode($sujet_mail) . '?=', $body, $headers);
+// Enveloppe (Return-Path) alignée sur le domaine : SPF include:mx.ovh.com valide l'envoi et DMARC passe.
+$envoye = mail($destinataire, '=?UTF-8?B?' . base64_encode($sujet_mail) . '?=', $body, $headers, '-f' . $expediteur);
 
 if ($envoye) {
     http_response_code(200);
