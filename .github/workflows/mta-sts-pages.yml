@@ -1,0 +1,38 @@
+# Publie la politique MTA-STS sur https://mta-sts.lumax-consulting.fr via GitHub Pages.
+# L'hébergement OVH mutualisé ne peut pas accueillir de domaine supplémentaire.
+# Contenu publié : le dossier mta-sts/ (garder mta-sts/.well-known/mta-sts.txt
+# identique à public/.well-known/mta-sts.txt).
+
+name: Publier MTA-STS (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "mta-sts/**"
+      - ".github/workflows/mta-sts-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./mta-sts
+      - id: deployment
+        uses: actions/deploy-pages@v4
