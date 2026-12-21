@@ -15,3 +15,4 @@
 - `public/googleb01d8e7fcd13bc5a.html` : fichier de validation Google Search Console. Ne jamais le supprimer ni le modifier.
 - Balise `msvalidate.01` dans `public/index.html` : validation Bing Webmaster Tools. Ne jamais la supprimer.
 - Aucune ressource externe : polices hébergées dans `public/assets/fonts/` (Space Grotesk, JetBrains Mono, WOFF2 latin + latin-ext, licence OFL) et déclarées en `@font-face` en tête de `site.css`. Ne pas réintroduire Google Fonts ni d'autre CDN.
+- Messagerie : `public/.well-known/mta-sts.txt` est la politique MTA-STS du domaine, servie aussi sur `mta-sts.lumax-consulting.fr` (multisite OVH pointant sur `www/`). Ne pas la supprimer ; si elle change, mettre à jour l'`id` de l'enregistrement DNS `_mta-sts`. Les formulaires PHP passent `-f` + l'expéditeur à `mail()` pour que l'enveloppe soit alignée (DMARC en `p=quarantine`) : ne pas retirer ce paramètre.

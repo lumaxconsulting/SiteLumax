@@ -158,7 +158,8 @@ $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
 $headers .= "Content-Transfer-Encoding: 8bit\r\n";
 
 // ─────────── ENVOI ───────────
-$envoye = mail($destinataire, '=?UTF-8?B?' . base64_encode($sujet_mail) . '?=', $corps, $headers);
+// Enveloppe (Return-Path) alignée sur le domaine : SPF include:mx.ovh.com valide l'envoi et DMARC passe.
+$envoye = mail($destinataire, '=?UTF-8?B?' . base64_encode($sujet_mail) . '?=', $corps, $headers, '-f' . $expediteur);
 
 if ($envoye) {
     http_response_code(200);
